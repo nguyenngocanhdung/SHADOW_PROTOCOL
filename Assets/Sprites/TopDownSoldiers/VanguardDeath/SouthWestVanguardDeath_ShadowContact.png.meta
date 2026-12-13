@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: 48cd8751721e69c4da8cae2d8b452e93
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1864422269919543788
+    second: SouthWestVanguardDeath_ShadowContact_0
+  - first:
+      213: -9106233594171495568
+    second: SouthWestVanguardDeath_ShadowContact_1
+  - first:
+      213: 3104241812322959346
+    second: SouthWestVanguardDeath_ShadowContact_2
+  - first:
+      213: 8224470571656913834
+    second: SouthWestVanguardDeath_ShadowContact_3
+  - first:
+      213: 1805044703201123770
+    second: SouthWestVanguardDeath_ShadowContact_4
+  - first:
+      213: 5294896430559538599
+    second: SouthWestVanguardDeath_ShadowContact_5
+  - first:
+      213: 2707325728884856516
+    second: SouthWestVanguardDeath_ShadowContact_6
+  - first:
+      213: 7924627454830066338
+    second: SouthWestVanguardDeath_ShadowContact_7
+  - first:
+      213: -8688684072594896001
+    second: SouthWestVanguardDeath_ShadowContact_8
+  - first:
+      213: 249052593109310336
+    second: SouthWestVanguardDeath_ShadowContact_9
+  - first:
+      213: -6402330464901532796
+    second: SouthWestVanguardDeath_ShadowContact_10
+  - first:
+      213: -554678377911604876
+    second: SouthWestVanguardDeath_ShadowContact_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SouthWestVanguardDeath_ShadowContact_0
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 38
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1c1e52d22cfd910800000000000000
+      internalID: 1864422269919543788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestVanguardDeath_ShadowContact_1
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 36
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07beda10bc820a180800000000000000
+      internalID: -9106233594171495568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestVanguardDeath_ShadowContact_2
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 35
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffbc683b7b741b20800000000000000
+      internalID: 3104241812322959346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestVanguardDeath_ShadowContact_3
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 37
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3a349e860332270800000000000000
+      internalID: 8224470571656913834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestVanguardDeath_ShadowContact_4
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 38
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdd002189ecc0910800000000000000
+      internalID: 1805044703201123770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestVanguardDeath_ShadowContact_5
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 36
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad2cf100404b7940800000000000000
+      internalID: 5294896430559538599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestVanguardDeath_ShadowContact_6
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c61579086a529520800000000000000
+      internalID: 2707325728884856516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestVanguardDeath_ShadowContact_7
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 11
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa34760faee9fd60800000000000000
+      internalID: 7924627454830066338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestVanguardDeath_ShadowContact_8
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 12
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b036fded79b6780800000000000000
+      internalID: -8688684072594896001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestVanguardDeath_ShadowContact_9
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 15
+        width: 41
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b9bae8300d47300800000000000000
+      internalID: 249052593109310336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestVanguardDeath_ShadowContact_10
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 16
+        width: 41
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483f1e8fc5a5627a0800000000000000
+      internalID: -6402330464901532796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestVanguardDeath_ShadowContact_11
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 15
+        width: 41
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4792dff34f26d48f0800000000000000
+      internalID: -554678377911604876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SouthWestVanguardDeath_ShadowContact_0: 1864422269919543788
+      SouthWestVanguardDeath_ShadowContact_1: -9106233594171495568
+      SouthWestVanguardDeath_ShadowContact_10: -6402330464901532796
+      SouthWestVanguardDeath_ShadowContact_11: -554678377911604876
+      SouthWestVanguardDeath_ShadowContact_2: 3104241812322959346
+      SouthWestVanguardDeath_ShadowContact_3: 8224470571656913834
+      SouthWestVanguardDeath_ShadowContact_4: 1805044703201123770
+      SouthWestVanguardDeath_ShadowContact_5: 5294896430559538599
+      SouthWestVanguardDeath_ShadowContact_6: 2707325728884856516
+      SouthWestVanguardDeath_ShadowContact_7: 7924627454830066338
+      SouthWestVanguardDeath_ShadowContact_8: -8688684072594896001
+      SouthWestVanguardDeath_ShadowContact_9: 249052593109310336
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

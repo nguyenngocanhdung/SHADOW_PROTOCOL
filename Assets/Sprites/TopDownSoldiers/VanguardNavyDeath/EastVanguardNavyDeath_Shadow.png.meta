@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: baed457323d050442a4586a323890211
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5874579506548833157
+    second: EastVanguardNavyDeath_Shadow_0
+  - first:
+      213: -1435876997133867099
+    second: EastVanguardNavyDeath_Shadow_1
+  - first:
+      213: 4194193357753871124
+    second: EastVanguardNavyDeath_Shadow_2
+  - first:
+      213: 173456155808110799
+    second: EastVanguardNavyDeath_Shadow_3
+  - first:
+      213: 673248208028013326
+    second: EastVanguardNavyDeath_Shadow_4
+  - first:
+      213: -6635637468776144440
+    second: EastVanguardNavyDeath_Shadow_5
+  - first:
+      213: 4517243390460568521
+    second: EastVanguardNavyDeath_Shadow_6
+  - first:
+      213: 5975941172717995288
+    second: EastVanguardNavyDeath_Shadow_7
+  - first:
+      213: 5072133779802545128
+    second: EastVanguardNavyDeath_Shadow_8
+  - first:
+      213: -452642805953448476
+    second: EastVanguardNavyDeath_Shadow_9
+  - first:
+      213: 3672744519549744504
+    second: EastVanguardNavyDeath_Shadow_10
+  - first:
+      213: 7013965627411398789
+    second: EastVanguardNavyDeath_Shadow_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EastVanguardNavyDeath_Shadow_0
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 37
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b740e5b401d497ea0800000000000000
+      internalID: -5874579506548833157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastVanguardNavyDeath_Shadow_1
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 41
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a76eac8a7db21ce0800000000000000
+      internalID: -1435876997133867099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastVanguardNavyDeath_Shadow_2
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 38
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41be83813a4c43a30800000000000000
+      internalID: 4194193357753871124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastVanguardNavyDeath_Shadow_3
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 42
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc81c07647d386200800000000000000
+      internalID: 173456155808110799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastVanguardNavyDeath_Shadow_4
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 37
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e039d2d9dabd75900800000000000000
+      internalID: 673248208028013326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastVanguardNavyDeath_Shadow_5
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 41
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1635711ea79e3a0800000000000000
+      internalID: -6635637468776144440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastVanguardNavyDeath_Shadow_6
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 15
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c322642ee870be30800000000000000
+      internalID: 4517243390460568521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastVanguardNavyDeath_Shadow_7
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 15
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815cc7ea5decee250800000000000000
+      internalID: 5975941172717995288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastVanguardNavyDeath_Shadow_8
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 14
+        width: 41
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebd366acc6d36640800000000000000
+      internalID: 5072133779802545128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastVanguardNavyDeath_Shadow_9
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 16
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5320524c3e7b9f0800000000000000
+      internalID: -452642805953448476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastVanguardNavyDeath_Shadow_10
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 16
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87576867ea538f230800000000000000
+      internalID: 3672744519549744504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastVanguardNavyDeath_Shadow_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 16
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58008a8939c965160800000000000000
+      internalID: 7013965627411398789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EastVanguardNavyDeath_Shadow_0: -5874579506548833157
+      EastVanguardNavyDeath_Shadow_1: -1435876997133867099
+      EastVanguardNavyDeath_Shadow_10: 3672744519549744504
+      EastVanguardNavyDeath_Shadow_11: 7013965627411398789
+      EastVanguardNavyDeath_Shadow_2: 4194193357753871124
+      EastVanguardNavyDeath_Shadow_3: 173456155808110799
+      EastVanguardNavyDeath_Shadow_4: 673248208028013326
+      EastVanguardNavyDeath_Shadow_5: -6635637468776144440
+      EastVanguardNavyDeath_Shadow_6: 4517243390460568521
+      EastVanguardNavyDeath_Shadow_7: 5975941172717995288
+      EastVanguardNavyDeath_Shadow_8: 5072133779802545128
+      EastVanguardNavyDeath_Shadow_9: -452642805953448476
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

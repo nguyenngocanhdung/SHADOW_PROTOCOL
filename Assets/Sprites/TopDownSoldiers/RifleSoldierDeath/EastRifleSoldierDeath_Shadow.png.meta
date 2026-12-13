@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: bf1220bf9cda2334ca9a591c0753192f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 715175960192008633
+    second: EastRifleSoldierDeath_Shadow_0
+  - first:
+      213: 4671824880287361316
+    second: EastRifleSoldierDeath_Shadow_1
+  - first:
+      213: -7581373851014492145
+    second: EastRifleSoldierDeath_Shadow_2
+  - first:
+      213: 1761177111364737920
+    second: EastRifleSoldierDeath_Shadow_3
+  - first:
+      213: -8018321127964329164
+    second: EastRifleSoldierDeath_Shadow_4
+  - first:
+      213: 1344089128417378115
+    second: EastRifleSoldierDeath_Shadow_5
+  - first:
+      213: 904090445993926092
+    second: EastRifleSoldierDeath_Shadow_6
+  - first:
+      213: -5336023924785097814
+    second: EastRifleSoldierDeath_Shadow_7
+  - first:
+      213: -1760962818706476499
+    second: EastRifleSoldierDeath_Shadow_8
+  - first:
+      213: -3508720581614564100
+    second: EastRifleSoldierDeath_Shadow_9
+  - first:
+      213: 2993438760510263188
+    second: EastRifleSoldierDeath_Shadow_10
+  - first:
+      213: -672918974042910930
+    second: EastRifleSoldierDeath_Shadow_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EastRifleSoldierDeath_Shadow_0
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 33
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1c4232fb0dce900800000000000000
+      internalID: 715175960192008633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastRifleSoldierDeath_Shadow_1
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 34
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4292c5ae9f7a5d040800000000000000
+      internalID: 4671824880287361316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastRifleSoldierDeath_Shadow_2
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 33
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0098dc76ac89c690800000000000000
+      internalID: -7581373851014492145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastRifleSoldierDeath_Shadow_3
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 16
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b917d6045f07810800000000000000
+      internalID: 1761177111364737920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastRifleSoldierDeath_Shadow_4
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 16
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b3da0ca6339b090800000000000000
+      internalID: -8018321127964329164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastRifleSoldierDeath_Shadow_5
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 16
+        width: 38
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f38c5e0f927a210800000000000000
+      internalID: 1344089128417378115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastRifleSoldierDeath_Shadow_6
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 13
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdda467879fb8c00800000000000000
+      internalID: 904090445993926092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastRifleSoldierDeath_Shadow_7
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 23
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3d23a0382a2f5b0800000000000000
+      internalID: -5336023924785097814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastRifleSoldierDeath_Shadow_8
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 13
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22745875adcf87e0800000000000000
+      internalID: -1760962818706476499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastRifleSoldierDeath_Shadow_9
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 23
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc03c498358e4fc0800000000000000
+      internalID: -3508720581614564100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastRifleSoldierDeath_Shadow_10
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 13
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f891951b4da8920800000000000000
+      internalID: 2993438760510263188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastRifleSoldierDeath_Shadow_11
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 23
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f4d8522cf49a6f0800000000000000
+      internalID: -672918974042910930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EastRifleSoldierDeath_Shadow_0: 715175960192008633
+      EastRifleSoldierDeath_Shadow_1: 4671824880287361316
+      EastRifleSoldierDeath_Shadow_10: 2993438760510263188
+      EastRifleSoldierDeath_Shadow_11: -672918974042910930
+      EastRifleSoldierDeath_Shadow_2: -7581373851014492145
+      EastRifleSoldierDeath_Shadow_3: 1761177111364737920
+      EastRifleSoldierDeath_Shadow_4: -8018321127964329164
+      EastRifleSoldierDeath_Shadow_5: 1344089128417378115
+      EastRifleSoldierDeath_Shadow_6: 904090445993926092
+      EastRifleSoldierDeath_Shadow_7: -5336023924785097814
+      EastRifleSoldierDeath_Shadow_8: -1760962818706476499
+      EastRifleSoldierDeath_Shadow_9: -3508720581614564100
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

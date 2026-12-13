@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: 69a413a2753aa554180277f79430968b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2845854235178385709
+    second: SouthClassicSoldierRedDeath_ShadowContact_0
+  - first:
+      213: -128784667006357842
+    second: SouthClassicSoldierRedDeath_ShadowContact_1
+  - first:
+      213: -2867815353069172140
+    second: SouthClassicSoldierRedDeath_ShadowContact_2
+  - first:
+      213: 4973917690201195980
+    second: SouthClassicSoldierRedDeath_ShadowContact_3
+  - first:
+      213: -6656785767964778151
+    second: SouthClassicSoldierRedDeath_ShadowContact_4
+  - first:
+      213: -6809524377805474366
+    second: SouthClassicSoldierRedDeath_ShadowContact_5
+  - first:
+      213: 5388711193919876955
+    second: SouthClassicSoldierRedDeath_ShadowContact_6
+  - first:
+      213: 181407120405388215
+    second: SouthClassicSoldierRedDeath_ShadowContact_7
+  - first:
+      213: 4286478572171710927
+    second: SouthClassicSoldierRedDeath_ShadowContact_8
+  - first:
+      213: 5404583781320669200
+    second: SouthClassicSoldierRedDeath_ShadowContact_9
+  - first:
+      213: 9080868169849145946
+    second: SouthClassicSoldierRedDeath_ShadowContact_10
+  - first:
+      213: 8019825034321100239
+    second: SouthClassicSoldierRedDeath_ShadowContact_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SouthClassicSoldierRedDeath_ShadowContact_0
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 28
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21495259518e7720800000000000000
+      internalID: 2845854235178385709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthClassicSoldierRedDeath_ShadowContact_1
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 33
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaea1961707763ef0800000000000000
+      internalID: -128784667006357842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthClassicSoldierRedDeath_ShadowContact_2
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 28
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a86e671297338d0800000000000000
+      internalID: -2867815353069172140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthClassicSoldierRedDeath_ShadowContact_3
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 33
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5497a49c7e60540800000000000000
+      internalID: 4973917690201195980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthClassicSoldierRedDeath_ShadowContact_4
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 28
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951659afc985e93a0800000000000000
+      internalID: -6656785767964778151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthClassicSoldierRedDeath_ShadowContact_5
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 33
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5ba8328a5bf71a0800000000000000
+      internalID: -6809524377805474366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthClassicSoldierRedDeath_ShadowContact_6
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fe3ceb74c88ca40800000000000000
+      internalID: 5388711193919876955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthClassicSoldierRedDeath_ShadowContact_7
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb5d7b90dc748200800000000000000
+      internalID: 181407120405388215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthClassicSoldierRedDeath_ShadowContact_8
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 14
+        width: 26
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc15e97fc81ac7b30800000000000000
+      internalID: 4286478572171710927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthClassicSoldierRedDeath_ShadowContact_9
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 19
+        width: 38
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018b47c7050f00b40800000000000000
+      internalID: 5404583781320669200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthClassicSoldierRedDeath_ShadowContact_10
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 20
+        width: 38
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a820cec79b50e70800000000000000
+      internalID: 9080868169849145946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthClassicSoldierRedDeath_ShadowContact_11
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 19
+        width: 38
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd7e7bb0642c4f60800000000000000
+      internalID: 8019825034321100239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SouthClassicSoldierRedDeath_ShadowContact_0: 2845854235178385709
+      SouthClassicSoldierRedDeath_ShadowContact_1: -128784667006357842
+      SouthClassicSoldierRedDeath_ShadowContact_10: 9080868169849145946
+      SouthClassicSoldierRedDeath_ShadowContact_11: 8019825034321100239
+      SouthClassicSoldierRedDeath_ShadowContact_2: -2867815353069172140
+      SouthClassicSoldierRedDeath_ShadowContact_3: 4973917690201195980
+      SouthClassicSoldierRedDeath_ShadowContact_4: -6656785767964778151
+      SouthClassicSoldierRedDeath_ShadowContact_5: -6809524377805474366
+      SouthClassicSoldierRedDeath_ShadowContact_6: 5388711193919876955
+      SouthClassicSoldierRedDeath_ShadowContact_7: 181407120405388215
+      SouthClassicSoldierRedDeath_ShadowContact_8: 4286478572171710927
+      SouthClassicSoldierRedDeath_ShadowContact_9: 5404583781320669200
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

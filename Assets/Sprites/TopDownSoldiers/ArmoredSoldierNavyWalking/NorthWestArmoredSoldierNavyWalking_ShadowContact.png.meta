@@ -1,0 +1,340 @@
+fileFormatVersion: 2
+guid: aea36ff69bb2f9643af8ee55e61056a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7547585037519645078
+    second: NorthWestArmoredSoldierNavyWalking_ShadowContact_0
+  - first:
+      213: -5625123416146769113
+    second: NorthWestArmoredSoldierNavyWalking_ShadowContact_1
+  - first:
+      213: 3244170045079191053
+    second: NorthWestArmoredSoldierNavyWalking_ShadowContact_2
+  - first:
+      213: 5579782976339986034
+    second: NorthWestArmoredSoldierNavyWalking_ShadowContact_3
+  - first:
+      213: -6087250111272660187
+    second: NorthWestArmoredSoldierNavyWalking_ShadowContact_4
+  - first:
+      213: 4519831841967662873
+    second: NorthWestArmoredSoldierNavyWalking_ShadowContact_5
+  - first:
+      213: -547531962943451029
+    second: NorthWestArmoredSoldierNavyWalking_ShadowContact_6
+  - first:
+      213: -5105018850497860543
+    second: NorthWestArmoredSoldierNavyWalking_ShadowContact_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierNavyWalking_ShadowContact_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66969ea567914790800000000000000
+      internalID: -7547585037519645078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierNavyWalking_ShadowContact_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b07d26e0c8fe1b0800000000000000
+      internalID: -5625123416146769113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierNavyWalking_ShadowContact_2
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e78e7b77b950d20800000000000000
+      internalID: 3244170045079191053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierNavyWalking_ShadowContact_3
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2764484dd0f5f6d40800000000000000
+      internalID: 5579782976339986034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierNavyWalking_ShadowContact_4
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523d2a2864eb58ba0800000000000000
+      internalID: -6087250111272660187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierNavyWalking_ShadowContact_5
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9176bf8fc1ba9be30800000000000000
+      internalID: 4519831841967662873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierNavyWalking_ShadowContact_6
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b605595a496c668f0800000000000000
+      internalID: -547531962943451029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierNavyWalking_ShadowContact_7
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ce66c27645729b0800000000000000
+      internalID: -5105018850497860543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NorthWestArmoredSoldierNavyWalking_ShadowContact_0: -7547585037519645078
+      NorthWestArmoredSoldierNavyWalking_ShadowContact_1: -5625123416146769113
+      NorthWestArmoredSoldierNavyWalking_ShadowContact_2: 3244170045079191053
+      NorthWestArmoredSoldierNavyWalking_ShadowContact_3: 5579782976339986034
+      NorthWestArmoredSoldierNavyWalking_ShadowContact_4: -6087250111272660187
+      NorthWestArmoredSoldierNavyWalking_ShadowContact_5: 4519831841967662873
+      NorthWestArmoredSoldierNavyWalking_ShadowContact_6: -547531962943451029
+      NorthWestArmoredSoldierNavyWalking_ShadowContact_7: -5105018850497860543
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,418 @@
+fileFormatVersion: 2
+guid: 699249be4037aa34285c1091994f7174
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1042829582049902518
+    second: NorthEastArmoredSoldierNavyDeath_ShadowContact_0
+  - first:
+      213: -920559182746223400
+    second: NorthEastArmoredSoldierNavyDeath_ShadowContact_1
+  - first:
+      213: -5603618809817781037
+    second: NorthEastArmoredSoldierNavyDeath_ShadowContact_2
+  - first:
+      213: 7785638700944156361
+    second: NorthEastArmoredSoldierNavyDeath_ShadowContact_3
+  - first:
+      213: -5610710591125093288
+    second: NorthEastArmoredSoldierNavyDeath_ShadowContact_4
+  - first:
+      213: -4801317591309365592
+    second: NorthEastArmoredSoldierNavyDeath_ShadowContact_5
+  - first:
+      213: -1843547811355044556
+    second: NorthEastArmoredSoldierNavyDeath_ShadowContact_6
+  - first:
+      213: -6779487333453627119
+    second: NorthEastArmoredSoldierNavyDeath_ShadowContact_7
+  - first:
+      213: 8691587720726993580
+    second: NorthEastArmoredSoldierNavyDeath_ShadowContact_8
+  - first:
+      213: -6758327345378373244
+    second: NorthEastArmoredSoldierNavyDeath_ShadowContact_9
+  - first:
+      213: -7410639164688327678
+    second: NorthEastArmoredSoldierNavyDeath_ShadowContact_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierNavyDeath_ShadowContact_0
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 38
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4085a035002781f0800000000000000
+      internalID: -1042829582049902518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierNavyDeath_ShadowContact_1
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 30
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dcffa5fc448933f0800000000000000
+      internalID: -920559182746223400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierNavyDeath_ShadowContact_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 30
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc2d18b162fb32b0800000000000000
+      internalID: -5603618809817781037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierNavyDeath_ShadowContact_3
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 38
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c66f4ff5252c0c60800000000000000
+      internalID: 7785638700944156361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierNavyDeath_ShadowContact_4
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 30
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8548776b170c222b0800000000000000
+      internalID: -5610710591125093288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierNavyDeath_ShadowContact_5
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aecb24d61b4e5db0800000000000000
+      internalID: -4801317591309365592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierNavyDeath_ShadowContact_6
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435dbb978076a66e0800000000000000
+      internalID: -1843547811355044556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierNavyDeath_ShadowContact_7
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 14
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1118c32803c6ae1a0800000000000000
+      internalID: -6779487333453627119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierNavyDeath_ShadowContact_8
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 19
+        width: 36
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa54146bf8be9870800000000000000
+      internalID: 8691587720726993580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierNavyDeath_ShadowContact_9
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 20
+        width: 36
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481d9e626199532a0800000000000000
+      internalID: -6758327345378373244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierNavyDeath_ShadowContact_10
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 19
+        width: 36
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c972661fe182990800000000000000
+      internalID: -7410639164688327678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NorthEastArmoredSoldierNavyDeath_ShadowContact_0: -1042829582049902518
+      NorthEastArmoredSoldierNavyDeath_ShadowContact_1: -920559182746223400
+      NorthEastArmoredSoldierNavyDeath_ShadowContact_10: -7410639164688327678
+      NorthEastArmoredSoldierNavyDeath_ShadowContact_2: -5603618809817781037
+      NorthEastArmoredSoldierNavyDeath_ShadowContact_3: 7785638700944156361
+      NorthEastArmoredSoldierNavyDeath_ShadowContact_4: -5610710591125093288
+      NorthEastArmoredSoldierNavyDeath_ShadowContact_5: -4801317591309365592
+      NorthEastArmoredSoldierNavyDeath_ShadowContact_6: -1843547811355044556
+      NorthEastArmoredSoldierNavyDeath_ShadowContact_7: -6779487333453627119
+      NorthEastArmoredSoldierNavyDeath_ShadowContact_8: 8691587720726993580
+      NorthEastArmoredSoldierNavyDeath_ShadowContact_9: -6758327345378373244
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

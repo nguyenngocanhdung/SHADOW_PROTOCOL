@@ -1,0 +1,366 @@
+fileFormatVersion: 2
+guid: e815d69dfbf69154381c4cf883e6fdc5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2631694638361532852
+    second: NorthClassicSoldierNavyDeath_ShadowContact_0
+  - first:
+      213: 1228178823546461780
+    second: NorthClassicSoldierNavyDeath_ShadowContact_1
+  - first:
+      213: 1587704793495828417
+    second: NorthClassicSoldierNavyDeath_ShadowContact_2
+  - first:
+      213: -4140064984382486158
+    second: NorthClassicSoldierNavyDeath_ShadowContact_3
+  - first:
+      213: 6295838195511604124
+    second: NorthClassicSoldierNavyDeath_ShadowContact_4
+  - first:
+      213: -8958685504283206013
+    second: NorthClassicSoldierNavyDeath_ShadowContact_5
+  - first:
+      213: 4925164947667842676
+    second: NorthClassicSoldierNavyDeath_ShadowContact_6
+  - first:
+      213: -5440379307945982740
+    second: NorthClassicSoldierNavyDeath_ShadowContact_7
+  - first:
+      213: -1246088229165752968
+    second: NorthClassicSoldierNavyDeath_ShadowContact_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NorthClassicSoldierNavyDeath_ShadowContact_0
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 28
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4629237ba75a7bd0800000000000000
+      internalID: -2631694638361532852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthClassicSoldierNavyDeath_ShadowContact_1
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 19
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ed422022e5b0110800000000000000
+      internalID: 1228178823546461780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthClassicSoldierNavyDeath_ShadowContact_2
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 28
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7f0800919a80610800000000000000
+      internalID: 1587704793495828417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthClassicSoldierNavyDeath_ShadowContact_3
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 20
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27949dae4d88b86c0800000000000000
+      internalID: -4140064984382486158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthClassicSoldierNavyDeath_ShadowContact_4
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 28
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c933ec66b7f4f5750800000000000000
+      internalID: 6295838195511604124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthClassicSoldierNavyDeath_ShadowContact_5
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 19
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e12cebffa5ca380800000000000000
+      internalID: -8958685504283206013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthClassicSoldierNavyDeath_ShadowContact_6
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47672fddc63b95440800000000000000
+      internalID: 4925164947667842676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthClassicSoldierNavyDeath_ShadowContact_7
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce48e7208d3ef74b0800000000000000
+      internalID: -5440379307945982740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthClassicSoldierNavyDeath_ShadowContact_8
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 14
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d97cd8b5105bee0800000000000000
+      internalID: -1246088229165752968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NorthClassicSoldierNavyDeath_ShadowContact_0: -2631694638361532852
+      NorthClassicSoldierNavyDeath_ShadowContact_1: 1228178823546461780
+      NorthClassicSoldierNavyDeath_ShadowContact_2: 1587704793495828417
+      NorthClassicSoldierNavyDeath_ShadowContact_3: -4140064984382486158
+      NorthClassicSoldierNavyDeath_ShadowContact_4: 6295838195511604124
+      NorthClassicSoldierNavyDeath_ShadowContact_5: -8958685504283206013
+      NorthClassicSoldierNavyDeath_ShadowContact_6: 4925164947667842676
+      NorthClassicSoldierNavyDeath_ShadowContact_7: -5440379307945982740
+      NorthClassicSoldierNavyDeath_ShadowContact_8: -1246088229165752968
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

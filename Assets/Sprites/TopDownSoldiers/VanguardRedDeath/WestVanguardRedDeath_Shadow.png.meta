@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: 68f703de3953cff46a38a16d52f78e61
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3798485003716431116
+    second: WestVanguardRedDeath_Shadow_0
+  - first:
+      213: -3433792380861899668
+    second: WestVanguardRedDeath_Shadow_1
+  - first:
+      213: -4366108407273338051
+    second: WestVanguardRedDeath_Shadow_2
+  - first:
+      213: -5208172435578714345
+    second: WestVanguardRedDeath_Shadow_3
+  - first:
+      213: 808317715060041136
+    second: WestVanguardRedDeath_Shadow_4
+  - first:
+      213: -3570713606606605039
+    second: WestVanguardRedDeath_Shadow_5
+  - first:
+      213: 3069828239360310247
+    second: WestVanguardRedDeath_Shadow_6
+  - first:
+      213: -2002502833639268690
+    second: WestVanguardRedDeath_Shadow_7
+  - first:
+      213: 9029938271179081834
+    second: WestVanguardRedDeath_Shadow_8
+  - first:
+      213: 3554208845780695348
+    second: WestVanguardRedDeath_Shadow_9
+  - first:
+      213: -2395163020089630484
+    second: WestVanguardRedDeath_Shadow_10
+  - first:
+      213: -5997572528575073514
+    second: WestVanguardRedDeath_Shadow_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WestVanguardRedDeath_Shadow_0
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 40
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d8a235cfde6b430800000000000000
+      internalID: 3798485003716431116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestVanguardRedDeath_Shadow_1
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 35
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c984ac508b850d0800000000000000
+      internalID: -3433792380861899668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestVanguardRedDeath_Shadow_2
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 41
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b40a549877863c0800000000000000
+      internalID: -4366108407273338051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestVanguardRedDeath_Shadow_3
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 36
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717895093cad8b7b0800000000000000
+      internalID: -5208172435578714345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestVanguardRedDeath_Shadow_4
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 40
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b52fcfdda8b73b00800000000000000
+      internalID: 808317715060041136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestVanguardRedDeath_Shadow_5
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 35
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1153f8ba4e6427ec0800000000000000
+      internalID: -3570713606606605039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestVanguardRedDeath_Shadow_6
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 15
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebb880e4883a9a20800000000000000
+      internalID: 3069828239360310247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestVanguardRedDeath_Shadow_7
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 15
+        width: 36
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaed733584ea534e0800000000000000
+      internalID: -2002502833639268690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestVanguardRedDeath_Shadow_8
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 14
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a688555d309c05d70800000000000000
+      internalID: 9029938271179081834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestVanguardRedDeath_Shadow_9
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 16
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4393f4e3d16135130800000000000000
+      internalID: 3554208845780695348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestVanguardRedDeath_Shadow_10
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 16
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0e7606ceba2ced0800000000000000
+      internalID: -2395163020089630484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestVanguardRedDeath_Shadow_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 16
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61334afcf8754cca0800000000000000
+      internalID: -5997572528575073514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WestVanguardRedDeath_Shadow_0: 3798485003716431116
+      WestVanguardRedDeath_Shadow_1: -3433792380861899668
+      WestVanguardRedDeath_Shadow_10: -2395163020089630484
+      WestVanguardRedDeath_Shadow_11: -5997572528575073514
+      WestVanguardRedDeath_Shadow_2: -4366108407273338051
+      WestVanguardRedDeath_Shadow_3: -5208172435578714345
+      WestVanguardRedDeath_Shadow_4: 808317715060041136
+      WestVanguardRedDeath_Shadow_5: -3570713606606605039
+      WestVanguardRedDeath_Shadow_6: 3069828239360310247
+      WestVanguardRedDeath_Shadow_7: -2002502833639268690
+      WestVanguardRedDeath_Shadow_8: 9029938271179081834
+      WestVanguardRedDeath_Shadow_9: 3554208845780695348
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

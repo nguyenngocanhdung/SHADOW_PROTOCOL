@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: 2e3c65f7f07c78243b7006689408045a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3882546984061605839
+    second: WestRifleSoldierRedDeath_Shadow_0
+  - first:
+      213: -1529284550127576624
+    second: WestRifleSoldierRedDeath_Shadow_1
+  - first:
+      213: 6646583864572818888
+    second: WestRifleSoldierRedDeath_Shadow_2
+  - first:
+      213: -3466149194977926686
+    second: WestRifleSoldierRedDeath_Shadow_3
+  - first:
+      213: 2811081057422730469
+    second: WestRifleSoldierRedDeath_Shadow_4
+  - first:
+      213: 1422118162181418013
+    second: WestRifleSoldierRedDeath_Shadow_5
+  - first:
+      213: 2718564527451818317
+    second: WestRifleSoldierRedDeath_Shadow_6
+  - first:
+      213: 4221094234813350971
+    second: WestRifleSoldierRedDeath_Shadow_7
+  - first:
+      213: -1658266412764677439
+    second: WestRifleSoldierRedDeath_Shadow_8
+  - first:
+      213: 1953631598947901035
+    second: WestRifleSoldierRedDeath_Shadow_9
+  - first:
+      213: 7134071746787747096
+    second: WestRifleSoldierRedDeath_Shadow_10
+  - first:
+      213: 3553084679582572863
+    second: WestRifleSoldierRedDeath_Shadow_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WestRifleSoldierRedDeath_Shadow_0
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 33
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc791c059e391e530800000000000000
+      internalID: 3882546984061605839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestRifleSoldierRedDeath_Shadow_1
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 34
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9172dddc3e6cae0800000000000000
+      internalID: -1529284550127576624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestRifleSoldierRedDeath_Shadow_2
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 33
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5b4b94fc86d3c50800000000000000
+      internalID: 6646583864572818888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestRifleSoldierRedDeath_Shadow_3
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 16
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1a5deeba3c5efc0800000000000000
+      internalID: -3466149194977926686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestRifleSoldierRedDeath_Shadow_4
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 16
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4e286f357f20720800000000000000
+      internalID: 2811081057422730469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestRifleSoldierRedDeath_Shadow_5
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 16
+        width: 36
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c647d0fe06cb310800000000000000
+      internalID: 1422118162181418013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestRifleSoldierRedDeath_Shadow_6
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 23
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d494ebdb8084ab520800000000000000
+      internalID: 2718564527451818317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestRifleSoldierRedDeath_Shadow_7
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 13
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34cf7d97d6549a30800000000000000
+      internalID: 4221094234813350971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestRifleSoldierRedDeath_Shadow_8
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 23
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca3334cb77acf8e0800000000000000
+      internalID: -1658266412764677439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestRifleSoldierRedDeath_Shadow_9
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 13
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e9445a691bc1b10800000000000000
+      internalID: 1953631598947901035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestRifleSoldierRedDeath_Shadow_10
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 23
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8152f6da470510360800000000000000
+      internalID: 7134071746787747096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WestRifleSoldierRedDeath_Shadow_11
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 13
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31e667e0b71f4130800000000000000
+      internalID: 3553084679582572863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WestRifleSoldierRedDeath_Shadow_0: 3882546984061605839
+      WestRifleSoldierRedDeath_Shadow_1: -1529284550127576624
+      WestRifleSoldierRedDeath_Shadow_10: 7134071746787747096
+      WestRifleSoldierRedDeath_Shadow_11: 3553084679582572863
+      WestRifleSoldierRedDeath_Shadow_2: 6646583864572818888
+      WestRifleSoldierRedDeath_Shadow_3: -3466149194977926686
+      WestRifleSoldierRedDeath_Shadow_4: 2811081057422730469
+      WestRifleSoldierRedDeath_Shadow_5: 1422118162181418013
+      WestRifleSoldierRedDeath_Shadow_6: 2718564527451818317
+      WestRifleSoldierRedDeath_Shadow_7: 4221094234813350971
+      WestRifleSoldierRedDeath_Shadow_8: -1658266412764677439
+      WestRifleSoldierRedDeath_Shadow_9: 1953631598947901035
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

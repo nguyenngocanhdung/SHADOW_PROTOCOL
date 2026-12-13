@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: 6a56d889490a8054299eac08c2644e75
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -12169456463432981
+    second: NorthWestVanguardGreyDeath_Shadow_0
+  - first:
+      213: 6899761011657830129
+    second: NorthWestVanguardGreyDeath_Shadow_1
+  - first:
+      213: 2884736256299143614
+    second: NorthWestVanguardGreyDeath_Shadow_2
+  - first:
+      213: -1630308037039521902
+    second: NorthWestVanguardGreyDeath_Shadow_3
+  - first:
+      213: -3720411130097833085
+    second: NorthWestVanguardGreyDeath_Shadow_4
+  - first:
+      213: 4969867670837174251
+    second: NorthWestVanguardGreyDeath_Shadow_5
+  - first:
+      213: 5633113871182554716
+    second: NorthWestVanguardGreyDeath_Shadow_6
+  - first:
+      213: 6191731242651028138
+    second: NorthWestVanguardGreyDeath_Shadow_7
+  - first:
+      213: 4058963309180493402
+    second: NorthWestVanguardGreyDeath_Shadow_8
+  - first:
+      213: 2211559702265343244
+    second: NorthWestVanguardGreyDeath_Shadow_9
+  - first:
+      213: 5164075909204123483
+    second: NorthWestVanguardGreyDeath_Shadow_10
+  - first:
+      213: -8884875426986627359
+    second: NorthWestVanguardGreyDeath_Shadow_11
+  - first:
+      213: 3150882309395546513
+    second: NorthWestVanguardGreyDeath_Shadow_12
+  - first:
+      213: -5643016564965162239
+    second: NorthWestVanguardGreyDeath_Shadow_13
+  - first:
+      213: -5849785681778321776
+    second: NorthWestVanguardGreyDeath_Shadow_14
+  - first:
+      213: -4267082698533561582
+    second: NorthWestVanguardGreyDeath_Shadow_15
+  - first:
+      213: 6507422873002213704
+    second: NorthWestVanguardGreyDeath_Shadow_16
+  - first:
+      213: -4844304088103001178
+    second: NorthWestVanguardGreyDeath_Shadow_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_0
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 43
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2336e91f3c4dff0800000000000000
+      internalID: -12169456463432981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 31
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe64f66510e0cf50800000000000000
+      internalID: 6899761011657830129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_2
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 44
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb196635754a80820800000000000000
+      internalID: 2884736256299143614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 31
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f7bc16a7bff59e0800000000000000
+      internalID: -1630308037039521902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_4
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 43
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38beb1ce9c17e5cc0800000000000000
+      internalID: -3720411130097833085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_5
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 31
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef92fca05488f440800000000000000
+      internalID: 4969867670837174251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_6
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 36
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5669276837dc2e40800000000000000
+      internalID: 5633113871182554716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_7
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 37
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa07ee82c27de550800000000000000
+      internalID: 6191731242651028138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_8
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 36
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e1c08df95545830800000000000000
+      internalID: 4058963309180493402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_9
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 15
+        width: 37
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d2815f4d901be10800000000000000
+      internalID: 2211559702265343244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_10
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 15
+        width: 39
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f9341ddab7aa740800000000000000
+      internalID: 5164075909204123483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_11
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 15
+        width: 36
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee6ddc8fd492b480800000000000000
+      internalID: -8884875426986627359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_12
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 16
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191859c24ce2abb20800000000000000
+      internalID: 3150882309395546513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_13
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 24
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1034b97055affa1b0800000000000000
+      internalID: -5643016564965162239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_14
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 16
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096df697ae261dea0800000000000000
+      internalID: -5849785681778321776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_15
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 25
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b11b6c4e648c4c0800000000000000
+      internalID: -4267082698533561582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_16
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 16
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8418c8c00a20f4a50800000000000000
+      internalID: 6507422873002213704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestVanguardGreyDeath_Shadow_17
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 24
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3e5ac191395ccb0800000000000000
+      internalID: -4844304088103001178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NorthWestVanguardGreyDeath_Shadow_0: -12169456463432981
+      NorthWestVanguardGreyDeath_Shadow_1: 6899761011657830129
+      NorthWestVanguardGreyDeath_Shadow_10: 5164075909204123483
+      NorthWestVanguardGreyDeath_Shadow_11: -8884875426986627359
+      NorthWestVanguardGreyDeath_Shadow_12: 3150882309395546513
+      NorthWestVanguardGreyDeath_Shadow_13: -5643016564965162239
+      NorthWestVanguardGreyDeath_Shadow_14: -5849785681778321776
+      NorthWestVanguardGreyDeath_Shadow_15: -4267082698533561582
+      NorthWestVanguardGreyDeath_Shadow_16: 6507422873002213704
+      NorthWestVanguardGreyDeath_Shadow_17: -4844304088103001178
+      NorthWestVanguardGreyDeath_Shadow_2: 2884736256299143614
+      NorthWestVanguardGreyDeath_Shadow_3: -1630308037039521902
+      NorthWestVanguardGreyDeath_Shadow_4: -3720411130097833085
+      NorthWestVanguardGreyDeath_Shadow_5: 4969867670837174251
+      NorthWestVanguardGreyDeath_Shadow_6: 5633113871182554716
+      NorthWestVanguardGreyDeath_Shadow_7: 6191731242651028138
+      NorthWestVanguardGreyDeath_Shadow_8: 4058963309180493402
+      NorthWestVanguardGreyDeath_Shadow_9: 2211559702265343244
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,470 @@
+fileFormatVersion: 2
+guid: 73def29cd4720f243b0fcef8118e754d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5837569953927086966
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_0
+  - first:
+      213: 1098612611422805524
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_1
+  - first:
+      213: -189377852206272046
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_2
+  - first:
+      213: 2961462725181197979
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_3
+  - first:
+      213: 281247653395309193
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_4
+  - first:
+      213: 4315110695294221606
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_5
+  - first:
+      213: 6154738521548226016
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_6
+  - first:
+      213: 8949153641436107165
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_7
+  - first:
+      213: 5319250900848446900
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_8
+  - first:
+      213: -373787814614420528
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_9
+  - first:
+      213: 4157892777238746071
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_10
+  - first:
+      213: 5700805869463069307
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_11
+  - first:
+      213: 3576832365347531557
+    second: SouthWestArmoredSoldierGreyDeath_ShadowContact_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_0
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 38
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cbea04e09ccfea0800000000000000
+      internalID: -5837569953927086966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_1
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 39
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ede91795e0f3f00800000000000000
+      internalID: 1098612611422805524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_2
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 33
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d13be6c8d13f5df0800000000000000
+      internalID: -189377852206272046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_3
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 38
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e4cf578aa391920800000000000000
+      internalID: 2961462725181197979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_4
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 19
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9822a8a204137e300800000000000000
+      internalID: 281247653395309193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_5
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 30
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d308f905a52eb30800000000000000
+      internalID: 4315110695294221606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_6
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 19
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed7b4e73160a6550800000000000000
+      internalID: 6154738521548226016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_7
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 30
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91513e72d7c13c70800000000000000
+      internalID: 8949153641436107165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_8
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 19
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd8f300386c1d940800000000000000
+      internalID: 5319250900848446900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_9
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 30
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3b98886f900daf0800000000000000
+      internalID: -373787814614420528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_10
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d35a71937dc3b930800000000000000
+      internalID: 4157892777238746071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_11
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72eeceebb45d1f40800000000000000
+      internalID: 5700805869463069307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestArmoredSoldierGreyDeath_ShadowContact_12
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52be8add51673a130800000000000000
+      internalID: 3576832365347531557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_0: -5837569953927086966
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_1: 1098612611422805524
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_10: 4157892777238746071
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_11: 5700805869463069307
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_12: 3576832365347531557
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_2: -189377852206272046
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_3: 2961462725181197979
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_4: 281247653395309193
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_5: 4315110695294221606
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_6: 6154738521548226016
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_7: 8949153641436107165
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_8: 5319250900848446900
+      SouthWestArmoredSoldierGreyDeath_ShadowContact_9: -373787814614420528
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

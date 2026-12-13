@@ -1,0 +1,522 @@
+fileFormatVersion: 2
+guid: 4cd5472deb7c4a842bcb330eef56094a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6787619857955337472
+    second: SouthWestRifleSoldierNavyDeath_Shadow_0
+  - first:
+      213: 7712390363714046513
+    second: SouthWestRifleSoldierNavyDeath_Shadow_1
+  - first:
+      213: 872707538940443881
+    second: SouthWestRifleSoldierNavyDeath_Shadow_2
+  - first:
+      213: -4303259981125012211
+    second: SouthWestRifleSoldierNavyDeath_Shadow_3
+  - first:
+      213: -2001624636732826059
+    second: SouthWestRifleSoldierNavyDeath_Shadow_4
+  - first:
+      213: 7920857098368888919
+    second: SouthWestRifleSoldierNavyDeath_Shadow_5
+  - first:
+      213: 6526920547789621808
+    second: SouthWestRifleSoldierNavyDeath_Shadow_6
+  - first:
+      213: 5272771077753257402
+    second: SouthWestRifleSoldierNavyDeath_Shadow_7
+  - first:
+      213: 4502614723805576792
+    second: SouthWestRifleSoldierNavyDeath_Shadow_8
+  - first:
+      213: 2399589059570569604
+    second: SouthWestRifleSoldierNavyDeath_Shadow_9
+  - first:
+      213: -6563974966397264527
+    second: SouthWestRifleSoldierNavyDeath_Shadow_10
+  - first:
+      213: -4431727157555047942
+    second: SouthWestRifleSoldierNavyDeath_Shadow_11
+  - first:
+      213: 8601771161163110348
+    second: SouthWestRifleSoldierNavyDeath_Shadow_12
+  - first:
+      213: -2225898927570698066
+    second: SouthWestRifleSoldierNavyDeath_Shadow_13
+  - first:
+      213: -3760236630744670697
+    second: SouthWestRifleSoldierNavyDeath_Shadow_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 16
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005b0d76c48723e50800000000000000
+      internalID: 6787619857955337472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_1
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 16
+        width: 35
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a425e7c2ae70b60800000000000000
+      internalID: 7712390363714046513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_2
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 30
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecb95302ea7c1c00800000000000000
+      internalID: 872707538940443881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_3
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 26
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05b3e8c8dfb744c0800000000000000
+      internalID: -4303259981125012211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_4
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 30
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e9ed97ffcc834e0800000000000000
+      internalID: -2001624636732826059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_5
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 26
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750b8e080998ced60800000000000000
+      internalID: 7920857098368888919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_6
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 13
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ac23838a7449a50800000000000000
+      internalID: 6526920547789621808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_7
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 30
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdbf6fdb55ac2940800000000000000
+      internalID: 5272771077753257402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_8
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 26
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85effd44c308c7e30800000000000000
+      internalID: 4502614723805576792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_9
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 16
+        width: 34
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4811e9e398d0d4120800000000000000
+      internalID: 2399589059570569604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 21
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d9555ab8318e4a0800000000000000
+      internalID: -6563974966397264527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_11
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 13
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1da7861a75f72c0800000000000000
+      internalID: -4431727157555047942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_12
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 21
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc793540c41af5770800000000000000
+      internalID: 8601771161163110348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 21
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0c93cf7b40c11e0800000000000000
+      internalID: -2225898927570698066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthWestRifleSoldierNavyDeath_Shadow_14
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 13
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e5d09f4b4f0dbc0800000000000000
+      internalID: -3760236630744670697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SouthWestRifleSoldierNavyDeath_Shadow_0: 6787619857955337472
+      SouthWestRifleSoldierNavyDeath_Shadow_1: 7712390363714046513
+      SouthWestRifleSoldierNavyDeath_Shadow_10: -6563974966397264527
+      SouthWestRifleSoldierNavyDeath_Shadow_11: -4431727157555047942
+      SouthWestRifleSoldierNavyDeath_Shadow_12: 8601771161163110348
+      SouthWestRifleSoldierNavyDeath_Shadow_13: -2225898927570698066
+      SouthWestRifleSoldierNavyDeath_Shadow_14: -3760236630744670697
+      SouthWestRifleSoldierNavyDeath_Shadow_2: 872707538940443881
+      SouthWestRifleSoldierNavyDeath_Shadow_3: -4303259981125012211
+      SouthWestRifleSoldierNavyDeath_Shadow_4: -2001624636732826059
+      SouthWestRifleSoldierNavyDeath_Shadow_5: 7920857098368888919
+      SouthWestRifleSoldierNavyDeath_Shadow_6: 6526920547789621808
+      SouthWestRifleSoldierNavyDeath_Shadow_7: 5272771077753257402
+      SouthWestRifleSoldierNavyDeath_Shadow_8: 4502614723805576792
+      SouthWestRifleSoldierNavyDeath_Shadow_9: 2399589059570569604
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

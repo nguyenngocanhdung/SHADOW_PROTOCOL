@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: f2242eb785b774f468d7eb965c78d59f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2658492499826521646
+    second: NorthEastArmoredSoldierDeath_Shadow_0
+  - first:
+      213: -4949815764037205091
+    second: NorthEastArmoredSoldierDeath_Shadow_1
+  - first:
+      213: -4601447921973572318
+    second: NorthEastArmoredSoldierDeath_Shadow_2
+  - first:
+      213: -2272503918437773888
+    second: NorthEastArmoredSoldierDeath_Shadow_3
+  - first:
+      213: -2180506471724618358
+    second: NorthEastArmoredSoldierDeath_Shadow_4
+  - first:
+      213: -2926288010414979533
+    second: NorthEastArmoredSoldierDeath_Shadow_5
+  - first:
+      213: -3210702258050981821
+    second: NorthEastArmoredSoldierDeath_Shadow_6
+  - first:
+      213: -1629754903766773920
+    second: NorthEastArmoredSoldierDeath_Shadow_7
+  - first:
+      213: 6580602648066493308
+    second: NorthEastArmoredSoldierDeath_Shadow_8
+  - first:
+      213: 8908419451905659380
+    second: NorthEastArmoredSoldierDeath_Shadow_9
+  - first:
+      213: 1519865408700542743
+    second: NorthEastArmoredSoldierDeath_Shadow_10
+  - first:
+      213: -6545757508494096100
+    second: NorthEastArmoredSoldierDeath_Shadow_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierDeath_Shadow_0
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 39
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9cccd18232b1bd0800000000000000
+      internalID: -2658492499826521646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierDeath_Shadow_1
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 37
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d930fe0b9c8be4bb0800000000000000
+      internalID: -4949815764037205091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierDeath_Shadow_2
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 39
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d4e469e7f5420c0800000000000000
+      internalID: -4601447921973572318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierDeath_Shadow_3
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 20
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd45d6f9b17670e0800000000000000
+      internalID: -2272503918437773888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierDeath_Shadow_4
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 31
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8de962bae84db1e0800000000000000
+      internalID: -2180506471724618358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierDeath_Shadow_5
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 21
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3360bb40f8cb367d0800000000000000
+      internalID: -2926288010414979533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierDeath_Shadow_6
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 31
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340a35dae4b4173d0800000000000000
+      internalID: -3210702258050981821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierDeath_Shadow_7
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 20
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06fc702cc82f169e0800000000000000
+      internalID: -1629754903766773920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierDeath_Shadow_8
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 31
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b8ffd2e3ff25b50800000000000000
+      internalID: 6580602648066493308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierDeath_Shadow_9
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 15
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1540dea4011ab70800000000000000
+      internalID: 8908419451905659380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierDeath_Shadow_10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 15
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fefff5985a71510800000000000000
+      internalID: 1519865408700542743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthEastArmoredSoldierDeath_Shadow_11
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 17
+        width: 34
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c190d581a3cc825a0800000000000000
+      internalID: -6545757508494096100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NorthEastArmoredSoldierDeath_Shadow_0: -2658492499826521646
+      NorthEastArmoredSoldierDeath_Shadow_1: -4949815764037205091
+      NorthEastArmoredSoldierDeath_Shadow_10: 1519865408700542743
+      NorthEastArmoredSoldierDeath_Shadow_11: -6545757508494096100
+      NorthEastArmoredSoldierDeath_Shadow_2: -4601447921973572318
+      NorthEastArmoredSoldierDeath_Shadow_3: -2272503918437773888
+      NorthEastArmoredSoldierDeath_Shadow_4: -2180506471724618358
+      NorthEastArmoredSoldierDeath_Shadow_5: -2926288010414979533
+      NorthEastArmoredSoldierDeath_Shadow_6: -3210702258050981821
+      NorthEastArmoredSoldierDeath_Shadow_7: -1629754903766773920
+      NorthEastArmoredSoldierDeath_Shadow_8: 6580602648066493308
+      NorthEastArmoredSoldierDeath_Shadow_9: 8908419451905659380
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

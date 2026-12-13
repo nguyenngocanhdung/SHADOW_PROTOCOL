@@ -1,0 +1,522 @@
+fileFormatVersion: 2
+guid: 5fa1ad99497944f49b4ce040c6aa6a61
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1095710688749306596
+    second: SouthVanguardNavyDeath_ShadowContact_0
+  - first:
+      213: 5590979076652270415
+    second: SouthVanguardNavyDeath_ShadowContact_1
+  - first:
+      213: 2732964561166430429
+    second: SouthVanguardNavyDeath_ShadowContact_2
+  - first:
+      213: -655860179381161921
+    second: SouthVanguardNavyDeath_ShadowContact_3
+  - first:
+      213: 3628702889234104674
+    second: SouthVanguardNavyDeath_ShadowContact_4
+  - first:
+      213: -1217797711654731463
+    second: SouthVanguardNavyDeath_ShadowContact_5
+  - first:
+      213: 2699984014356097476
+    second: SouthVanguardNavyDeath_ShadowContact_6
+  - first:
+      213: 6737480475664363276
+    second: SouthVanguardNavyDeath_ShadowContact_7
+  - first:
+      213: -591447112182565999
+    second: SouthVanguardNavyDeath_ShadowContact_8
+  - first:
+      213: -2251995129519008828
+    second: SouthVanguardNavyDeath_ShadowContact_9
+  - first:
+      213: -3438845752327072931
+    second: SouthVanguardNavyDeath_ShadowContact_10
+  - first:
+      213: 305550006899526803
+    second: SouthVanguardNavyDeath_ShadowContact_11
+  - first:
+      213: 6052401253853752468
+    second: SouthVanguardNavyDeath_ShadowContact_12
+  - first:
+      213: -7922227047009302027
+    second: SouthVanguardNavyDeath_ShadowContact_13
+  - first:
+      213: 3114249367557035970
+    second: SouthVanguardNavyDeath_ShadowContact_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_0
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 30
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1dbf741fe04bc0f0800000000000000
+      internalID: -1095710688749306596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_1
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 36
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43008219d5279d40800000000000000
+      internalID: 5590979076652270415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_2
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 30
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd07e0cd9c07de520800000000000000
+      internalID: 2732964561166430429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_3
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 37
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3079a944aae5e6f0800000000000000
+      internalID: -655860179381161921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_4
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 30
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2618b345d0ebb5230800000000000000
+      internalID: 3628702889234104674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_5
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 36
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9314984fe63891fe0800000000000000
+      internalID: -1217797711654731463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_6
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9adeae725487520800000000000000
+      internalID: 2699984014356097476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_7
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 10
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0faa11cbc6508d50800000000000000
+      internalID: 6737480475664363276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_8
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 9
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1937dee2cf1cac7f0800000000000000
+      internalID: -591447112182565999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_9
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 15
+        width: 41
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c31c1d7c5e4fb0e0800000000000000
+      internalID: -2251995129519008828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_10
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 5
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d531f2f0204c640d0800000000000000
+      internalID: -3438845752327072931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_11
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 16
+        width: 41
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c4d56cc188d3400800000000000000
+      internalID: 305550006899526803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_12
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 6
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ce4169fd27ef350800000000000000
+      internalID: 6052401253853752468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_13
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 15
+        width: 41
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9c40979789e0290800000000000000
+      internalID: -7922227047009302027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthVanguardNavyDeath_ShadowContact_14
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 5
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7d83fbc49083b20800000000000000
+      internalID: 3114249367557035970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SouthVanguardNavyDeath_ShadowContact_0: -1095710688749306596
+      SouthVanguardNavyDeath_ShadowContact_1: 5590979076652270415
+      SouthVanguardNavyDeath_ShadowContact_10: -3438845752327072931
+      SouthVanguardNavyDeath_ShadowContact_11: 305550006899526803
+      SouthVanguardNavyDeath_ShadowContact_12: 6052401253853752468
+      SouthVanguardNavyDeath_ShadowContact_13: -7922227047009302027
+      SouthVanguardNavyDeath_ShadowContact_14: 3114249367557035970
+      SouthVanguardNavyDeath_ShadowContact_2: 2732964561166430429
+      SouthVanguardNavyDeath_ShadowContact_3: -655860179381161921
+      SouthVanguardNavyDeath_ShadowContact_4: 3628702889234104674
+      SouthVanguardNavyDeath_ShadowContact_5: -1217797711654731463
+      SouthVanguardNavyDeath_ShadowContact_6: 2699984014356097476
+      SouthVanguardNavyDeath_ShadowContact_7: 6737480475664363276
+      SouthVanguardNavyDeath_ShadowContact_8: -591447112182565999
+      SouthVanguardNavyDeath_ShadowContact_9: -2251995129519008828
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

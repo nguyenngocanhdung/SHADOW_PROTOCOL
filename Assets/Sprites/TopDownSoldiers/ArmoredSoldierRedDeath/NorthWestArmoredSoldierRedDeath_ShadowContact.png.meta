@@ -1,0 +1,366 @@
+fileFormatVersion: 2
+guid: f4e141fe7d773bd4881e04c4d5160094
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1402990822345692823
+    second: NorthWestArmoredSoldierRedDeath_ShadowContact_0
+  - first:
+      213: 2533407534637938373
+    second: NorthWestArmoredSoldierRedDeath_ShadowContact_1
+  - first:
+      213: -71228334963479
+    second: NorthWestArmoredSoldierRedDeath_ShadowContact_2
+  - first:
+      213: 8494578693264625294
+    second: NorthWestArmoredSoldierRedDeath_ShadowContact_3
+  - first:
+      213: 8945451938644929108
+    second: NorthWestArmoredSoldierRedDeath_ShadowContact_4
+  - first:
+      213: -1276177393197001928
+    second: NorthWestArmoredSoldierRedDeath_ShadowContact_5
+  - first:
+      213: 8208068868034563498
+    second: NorthWestArmoredSoldierRedDeath_ShadowContact_6
+  - first:
+      213: 2386438903715769798
+    second: NorthWestArmoredSoldierRedDeath_ShadowContact_7
+  - first:
+      213: -2755507876718570654
+    second: NorthWestArmoredSoldierRedDeath_ShadowContact_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierRedDeath_ShadowContact_0
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 34
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969a3fac743978ce0800000000000000
+      internalID: -1402990822345692823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierRedDeath_ShadowContact_1
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 19
+        width: 36
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6746deab8782320800000000000000
+      internalID: 2533407534637938373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierRedDeath_ShadowContact_2
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 35
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4856cd73fbffff0800000000000000
+      internalID: -71228334963479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierRedDeath_ShadowContact_3
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 20
+        width: 36
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ec3a8b05ec2e570800000000000000
+      internalID: 8494578693264625294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierRedDeath_ShadowContact_4
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 34
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45aa246a421a42c70800000000000000
+      internalID: 8945451938644929108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierRedDeath_ShadowContact_5
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 19
+        width: 36
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833db102c6b1a4ee0800000000000000
+      internalID: -1276177393197001928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierRedDeath_ShadowContact_6
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad8423b52be8e170800000000000000
+      internalID: 8208068868034563498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierRedDeath_ShadowContact_7
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cda62ef9855e1120800000000000000
+      internalID: 2386438903715769798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NorthWestArmoredSoldierRedDeath_ShadowContact_8
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 16
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26316687f2872c9d0800000000000000
+      internalID: -2755507876718570654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NorthWestArmoredSoldierRedDeath_ShadowContact_0: -1402990822345692823
+      NorthWestArmoredSoldierRedDeath_ShadowContact_1: 2533407534637938373
+      NorthWestArmoredSoldierRedDeath_ShadowContact_2: -71228334963479
+      NorthWestArmoredSoldierRedDeath_ShadowContact_3: 8494578693264625294
+      NorthWestArmoredSoldierRedDeath_ShadowContact_4: 8945451938644929108
+      NorthWestArmoredSoldierRedDeath_ShadowContact_5: -1276177393197001928
+      NorthWestArmoredSoldierRedDeath_ShadowContact_6: 8208068868034563498
+      NorthWestArmoredSoldierRedDeath_ShadowContact_7: 2386438903715769798
+      NorthWestArmoredSoldierRedDeath_ShadowContact_8: -2755507876718570654
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,366 @@
+fileFormatVersion: 2
+guid: a1853d63799da5341a76d018acdb2f5e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8004706749910548667
+    second: EastArmoredSoldierRedDeath_ShadowContact_0
+  - first:
+      213: -7579004152199192833
+    second: EastArmoredSoldierRedDeath_ShadowContact_1
+  - first:
+      213: -8667644018005657645
+    second: EastArmoredSoldierRedDeath_ShadowContact_2
+  - first:
+      213: 2466976642708193148
+    second: EastArmoredSoldierRedDeath_ShadowContact_3
+  - first:
+      213: -7463311205848415711
+    second: EastArmoredSoldierRedDeath_ShadowContact_4
+  - first:
+      213: -2665831836605477032
+    second: EastArmoredSoldierRedDeath_ShadowContact_5
+  - first:
+      213: 6581042813409466573
+    second: EastArmoredSoldierRedDeath_ShadowContact_6
+  - first:
+      213: -7972363290134235143
+    second: EastArmoredSoldierRedDeath_ShadowContact_7
+  - first:
+      213: -7165671328790477689
+    second: EastArmoredSoldierRedDeath_ShadowContact_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EastArmoredSoldierRedDeath_ShadowContact_0
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 19
+        width: 38
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ff8682f9199e090800000000000000
+      internalID: -8004706749910548667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastArmoredSoldierRedDeath_ShadowContact_1
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 34
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffed4fcf0e7f1d690800000000000000
+      internalID: -7579004152199192833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastArmoredSoldierRedDeath_ShadowContact_2
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 20
+        width: 38
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7bb3350b756b780800000000000000
+      internalID: -8667644018005657645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastArmoredSoldierRedDeath_ShadowContact_3
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 32
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fbec99f267c3220800000000000000
+      internalID: 2466976642708193148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastArmoredSoldierRedDeath_ShadowContact_4
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 19
+        width: 38
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1228637200efc6890800000000000000
+      internalID: -7463311205848415711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastArmoredSoldierRedDeath_ShadowContact_5
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 34
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f043c9110110bd0800000000000000
+      internalID: -2665831836605477032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastArmoredSoldierRedDeath_ShadowContact_6
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc898e8229f845b50800000000000000
+      internalID: 6581042813409466573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastArmoredSoldierRedDeath_ShadowContact_7
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 12
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f73f27b3d97c5190800000000000000
+      internalID: -7972363290134235143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EastArmoredSoldierRedDeath_ShadowContact_8
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 17
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7840e3e44eb6e8c90800000000000000
+      internalID: -7165671328790477689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EastArmoredSoldierRedDeath_ShadowContact_0: -8004706749910548667
+      EastArmoredSoldierRedDeath_ShadowContact_1: -7579004152199192833
+      EastArmoredSoldierRedDeath_ShadowContact_2: -8667644018005657645
+      EastArmoredSoldierRedDeath_ShadowContact_3: 2466976642708193148
+      EastArmoredSoldierRedDeath_ShadowContact_4: -7463311205848415711
+      EastArmoredSoldierRedDeath_ShadowContact_5: -2665831836605477032
+      EastArmoredSoldierRedDeath_ShadowContact_6: 6581042813409466573
+      EastArmoredSoldierRedDeath_ShadowContact_7: -7972363290134235143
+      EastArmoredSoldierRedDeath_ShadowContact_8: -7165671328790477689
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

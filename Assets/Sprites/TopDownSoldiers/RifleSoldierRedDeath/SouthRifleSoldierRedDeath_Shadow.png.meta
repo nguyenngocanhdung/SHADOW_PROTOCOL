@@ -1,0 +1,366 @@
+fileFormatVersion: 2
+guid: ea6e5ddf4b325a84a9558873e5b0a0e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3372122833940785525
+    second: SouthRifleSoldierRedDeath_Shadow_0
+  - first:
+      213: -690973282775565565
+    second: SouthRifleSoldierRedDeath_Shadow_1
+  - first:
+      213: -7449533858639120354
+    second: SouthRifleSoldierRedDeath_Shadow_2
+  - first:
+      213: 7797084160439207534
+    second: SouthRifleSoldierRedDeath_Shadow_3
+  - first:
+      213: -882516399112401933
+    second: SouthRifleSoldierRedDeath_Shadow_4
+  - first:
+      213: -7851235328582582683
+    second: SouthRifleSoldierRedDeath_Shadow_5
+  - first:
+      213: -6825783779882911461
+    second: SouthRifleSoldierRedDeath_Shadow_6
+  - first:
+      213: -8175829660892807288
+    second: SouthRifleSoldierRedDeath_Shadow_7
+  - first:
+      213: -1393852304573581975
+    second: SouthRifleSoldierRedDeath_Shadow_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SouthRifleSoldierRedDeath_Shadow_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 16
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86d9f71620d331d0800000000000000
+      internalID: -3372122833940785525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthRifleSoldierRedDeath_Shadow_1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 15
+        width: 38
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b70e2d57b2966f0800000000000000
+      internalID: -690973282775565565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthRifleSoldierRedDeath_Shadow_2
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 7
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18f195cc60fd9890800000000000000
+      internalID: -7449533858639120354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthRifleSoldierRedDeath_Shadow_3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 8
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66cdc2bbbec43c60800000000000000
+      internalID: 7797084160439207534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthRifleSoldierRedDeath_Shadow_4
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 28
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbc272c20ca0c3f0800000000000000
+      internalID: -882516399112401933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthRifleSoldierRedDeath_Shadow_5
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 7
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e76d7f01fca0390800000000000000
+      internalID: -7851235328582582683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthRifleSoldierRedDeath_Shadow_6
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 12
+        width: 40
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19b47611d1f541a0800000000000000
+      internalID: -6825783779882911461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthRifleSoldierRedDeath_Shadow_7
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 14
+        width: 24
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fb166ad3e998e80800000000000000
+      internalID: -8175829660892807288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthRifleSoldierRedDeath_Shadow_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 14
+        width: 24
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9653884c6ba08ace0800000000000000
+      internalID: -1393852304573581975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SouthRifleSoldierRedDeath_Shadow_0: -3372122833940785525
+      SouthRifleSoldierRedDeath_Shadow_1: -690973282775565565
+      SouthRifleSoldierRedDeath_Shadow_2: -7449533858639120354
+      SouthRifleSoldierRedDeath_Shadow_3: 7797084160439207534
+      SouthRifleSoldierRedDeath_Shadow_4: -882516399112401933
+      SouthRifleSoldierRedDeath_Shadow_5: -7851235328582582683
+      SouthRifleSoldierRedDeath_Shadow_6: -6825783779882911461
+      SouthRifleSoldierRedDeath_Shadow_7: -8175829660892807288
+      SouthRifleSoldierRedDeath_Shadow_8: -1393852304573581975
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -14,6 +14,7 @@ public class PlayerHealth : MonoBehaviour
         get { return maxHealth; }
     }
     private bool isDead = false;
+    [SerializeField] private GameOverUI gameOverUI;
     private void Awake()
     {
         currentHealth = maxHealth;
@@ -53,15 +54,12 @@ public class PlayerHealth : MonoBehaviour
         {
             rb.linearVelocity = Vector2.zero;
         }
-
+        if (gameOverUI != null)
+        {
+            gameOverUI.ShowGameOver();
+        }
         Debug.Log("KAI has died!");
     }
-    private void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.H))
-        {
-            TakeDamage(10);
-        }
-    }
+
 }
 

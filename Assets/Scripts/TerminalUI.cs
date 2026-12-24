@@ -12,7 +12,15 @@ public class TerminalUI : MonoBehaviour
 
     public void OpenTerminal()
     {
-        terminalPanel.SetActive(true);
+        if (terminalPanel != null)
+        {
+            terminalPanel.SetActive(true);
+        }
+        else
+        {
+            Debug.LogWarning("TerminalPanel is not assigned!");
+            return;
+        }
 
         if (playerMovement != null)
         {
@@ -24,7 +32,10 @@ public class TerminalUI : MonoBehaviour
 
     public void CloseTerminal()
     {
-        terminalPanel.SetActive(false);
+        if (terminalPanel != null)
+        {
+            terminalPanel.SetActive(false);
+        }
 
         if (playerMovement != null)
         {

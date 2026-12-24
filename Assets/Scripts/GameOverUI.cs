@@ -8,7 +8,14 @@ public class GameOverUI : MonoBehaviour
 
     public void ShowGameOver()
     {
-        gameOverPanel.SetActive(true);
+        if (gameOverPanel != null)
+        {
+            gameOverPanel.SetActive(true);
+        }
+        else
+        {
+            Debug.LogWarning("GameOverPanel is not assigned!");
+        }
     }
     public void RetryGame()
     {

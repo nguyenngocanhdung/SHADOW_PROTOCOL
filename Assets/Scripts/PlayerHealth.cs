@@ -21,6 +21,10 @@ public class PlayerHealth : MonoBehaviour
     }
     public void TakeDamage(int damage)
     {
+        if (damage <= 0)
+        {
+            return;
+        }
         if (isDead)
         {
             return;

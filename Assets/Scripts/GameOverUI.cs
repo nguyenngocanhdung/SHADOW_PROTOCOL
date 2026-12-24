@@ -12,6 +12,7 @@ public class GameOverUI : MonoBehaviour
     }
     public void RetryGame()
     {
+        Debug.Log("RETRY BUTTON CLICKED!");
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }

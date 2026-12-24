@@ -12,7 +12,8 @@ GameObject:
   - component: {fileID: 1945502955484914879}
   - component: {fileID: 680966362522841737}
   - component: {fileID: 1889083251895174032}
-  m_Layer: 0
+  - component: {fileID: 1931170793268547399}
+  m_Layer: 3
   m_Name: Button_Small
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34,6 +35,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1931170793268547399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1931170793268547390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1a2b3c4d5e64789b0c1d2e3f4a50003, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GateButton
+  gatesToOpen: []
+  openNearestGateIfUnassigned: 1
+  oneTimeUse: 1
+  triggerOnStep: 0
+  activatedColor: {r: 0.35, g: 1, b: 0.45, a: 1}
 --- !u!212 &1945502955484914879
 SpriteRenderer:
   serializedVersion: 3

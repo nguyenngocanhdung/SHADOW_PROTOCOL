@@ -10,6 +10,21 @@ public class TerminalUI : MonoBehaviour
     [Header("Mission")]
     [SerializeField] private MissionManager missionManager;
 
+    private void Awake()
+    {
+        if (playerMovement == null)
+        {
+            playerMovement = FindFirstObjectByType<PlayerMovement>();
+        }
+
+        if (missionManager == null)
+        {
+            missionManager = FindFirstObjectByType<MissionManager>();
+        }
+    }
+
+    public bool IsOpen => terminalPanel != null && terminalPanel.activeSelf;
+
     public void OpenTerminal()
     {
         if (terminalPanel != null)

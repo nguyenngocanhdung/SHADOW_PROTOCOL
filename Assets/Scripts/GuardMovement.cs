@@ -32,6 +32,12 @@ public class GuardMovement : MonoBehaviour
     [Tooltip("Tên Layer được coi là tường/vật cản. Guard chạm vào sẽ báo cho GuardAI qua sự kiện OnHitObstacle")]
     [SerializeField] private string obstacleLayerName = "Obstacle";
 
+    [Tooltip("Bật: Guard đổi hướng khi chạm mọi collider rắn (Props, Gate, Button, Computer...), chỉ bỏ qua Player và Trigger")]
+    [SerializeField] private bool reactToAllSolidObstacles = true;
+
+    [Tooltip("Tên Layer của Player để không nhầm Player là tường")]
+    [SerializeField] private string playerLayerName = "Player";
+
     /// <summary>Được gọi khi Guard va chạm vật lý với tường/vật cản (dùng cho GuardAI xử lý đổi hướng).</summary>
     public event Action OnHitObstacle;
 
@@ -137,22 +143,46 @@ public class GuardMovement : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        CheckObstacleHit(collision.gameObject);
+        CheckObstacleHit(collision);
     }
 
     private void OnCollisionStay2D(Collision2D collision)
     {
-        // Guard có thể bị "dính" vào tường nhiều frame liên tiếp khi đi chéo,
-        // nên vẫn cần kiểm tra liên tục chứ không chỉ lúc va chạm đầu tiên.
-        CheckObstacleHit(collision.gameObject);
+        CheckObstacleHit(collision);
     }
 
-    private void CheckObstacleHit(GameObject other)
+    private void CheckObstacleHit(Collision2D collision)
     {
-        int obstacleLayer = LayerMask.NameToLayer(obstacleLayerName);
-        if (obstacleLayer != -1 && other.layer == obstacleLayer)
+        if (collision.collider == null || collision.collider.isTrigger)
+            return;
+
+        if (reactToAllSolidObstacles)
         {
-            OnHitObstacle?.Invoke();
+            int playerLayer = LayerMask.NameToLayer(playerLayerName);
+            if ((playerLayer != -1 && collision.gameObject.layer == playerLayer)
+                || collision.collider.GetComponent<PlayerMovement>() != null)
+                return;
         }
+        else
+        {
+            int obstacleLayer = LayerMask.NameToLayer(obstacleLayerName);
+            if (obstacleLayer == -1 || collision.gameObject.layer != obstacleLayer)
+                return;
+        }
+
+        if (collision.contactCount > 0)
+        {
+            Vector2 awayDirection = collision.GetContact(0).normal;
+
+            if (currentMoveDir != Vector2.zero && Vector2.Dot(awayDirection, currentMoveDir) > 0f)
+                awayDirection = -awayDirection;
+
+            currentMoveDir = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
+
+            FaceDirection(awayDirection);
+        }
+
+        OnHitObstacle?.Invoke();
     }
 }

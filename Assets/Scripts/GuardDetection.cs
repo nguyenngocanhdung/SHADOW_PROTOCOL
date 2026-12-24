@@ -13,6 +13,8 @@ public class GuardDetection : MonoBehaviour
     [Header("Vùng quan sát")]
     [Tooltip("Bán kính tối đa Guard có thể nhìn thấy Player")]
     [SerializeField] private float viewRadius = 5f;
+    [Tooltip("Khoảng cách phát hiện Player ở mọi hướng")]
+    [SerializeField] private float closeDetectionRadius = 1.5f;
 
     [Tooltip("Góc nhìn của Guard (độ). 90 = nhìn được 45 độ mỗi bên so với hướng mặt")]
     [Range(0f, 360f)]
@@ -48,14 +50,27 @@ public class GuardDetection : MonoBehaviour
         Vector2 directionToPlayer = (target.transform.position - transform.position).normalized;
 
         // 2. Kiểm tra hướng nhìn: Player có nằm trong góc nhìn (viewAngle) không
-        float angleToPlayer = Vector2.Angle(FacingDirection, directionToPlayer);
-        if (angleToPlayer > viewAngle / 2f)
+        // 2. Kiểm tra khoảng cách và hướng nhìn
+        float distanceToPlayer = Vector2.Distance(
+            transform.position,
+            target.transform.position
+        );
+
+        float angleToPlayer = Vector2.Angle(
+            FacingDirection,
+            directionToPlayer
+        );
+
+        // Nếu Player ở ngoài vùng cảnh giác gần,
+        // Guard phải kiểm tra góc nhìn bình thường.
+        if (distanceToPlayer > closeDetectionRadius &&
+            angleToPlayer > viewAngle / 2f)
         {
             return false;
         }
 
         // 3. Kiểm tra vật cản chắn tầm nhìn (line of sight) bằng Raycast
-        float distanceToPlayer = Vector2.Distance(transform.position, target.transform.position);
+     
         RaycastHit2D hit = Physics2D.Raycast(transform.position, directionToPlayer, distanceToPlayer, obstacleMask);
 
         if (hit.collider != null)

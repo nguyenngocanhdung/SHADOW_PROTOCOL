@@ -9,7 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3663363018227244070}
-  m_Layer: 0
+  - component: {fileID: 6766972907855799599}
+  m_Layer: 9
   m_Name: GateY_Root1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33,6 +34,19 @@ Transform:
   - {fileID: 7126070493176205040}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6766972907855799599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6766972907855799503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1a2b3c4d5e64789b0c1d2e3f4a50002, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LaserGate
+  startsOpen: 0
 --- !u!1 &7868030605517067475
 GameObject:
   m_ObjectHideFlags: 0
@@ -45,7 +59,7 @@ GameObject:
   - component: {fileID: 6602202100243179000}
   - component: {fileID: 1660903272761114897}
   - component: {fileID: 6340155881811433473}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: GateY1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -207,7 +221,7 @@ GameObject:
   - component: {fileID: 5652549875301825664}
   - component: {fileID: 374047196078678313}
   - component: {fileID: 2751294214463118}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: GateY2
   m_TagString: Untagged
   m_Icon: {fileID: 0}

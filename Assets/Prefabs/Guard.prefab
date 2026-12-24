@@ -207,10 +207,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bf0f9fc6a93c37448b0daaac0df836ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GuardMovement
-  patrolSpeed: 2
-  chaseSpeed: 3.5
+  patrolSpeed: 1.5
+  chaseSpeed: 3
   arriveThreshold: 0.1
   obstacleLayerName: Obstacle
+  reactToAllSolidObstacles: 1
+  playerLayerName: Player
 --- !u!114 &1874496370000000001
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -228,8 +230,10 @@ MonoBehaviour:
   waitTimeAtWaypoint: 2
   useStartPositionAsCenter: 1
   patrolAreaCenter: {x: 0, y: 0}
-  patrolAreaSize: {x: 8, y: 8}
-  wanderDistance: 3
+  patrolAreaSize: {x: 6, y: 6}
+  wanderDistance: 2
+  stuckCheckInterval: 0.45
+  minProgressDistance: 0.08
 --- !u!114 &1874496366000000001
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -242,8 +246,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5a1192a149d3e7146ae4b88e4ae977d0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GuardDetection
-  viewRadius: 6
-  viewAngle: 90
+  viewRadius: 5
+  closeDetectionRadius: 1
+  viewAngle: 104
   obstacleMask:
     serializedVersion: 2
     m_Bits: 512
@@ -266,7 +271,7 @@ MonoBehaviour:
   bulletPrefab: {fileID: 5985800614582470802, guid: a2a2fa39c1ca10248b0e478e6f358a31, type: 3}
   muzzle: {fileID: 0}
   bulletSpeed: 4.5
-  bulletDamage: 1
+  bulletDamage: 10
   fireCooldown: 1.5
 --- !u!114 &1874496364000000001
 MonoBehaviour:
@@ -280,6 +285,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2dccfe38c9acdb4d95c808e9a411ff3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GuardAI
+  attackType: 0
   shootRange: 5
   stopToShootDistance: 1.5
   obstacleReactionCooldown: 0.5

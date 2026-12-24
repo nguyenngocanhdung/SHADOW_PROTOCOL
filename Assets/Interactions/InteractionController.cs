@@ -1,63 +1,159 @@
-
+using TMPro;
 using UnityEngine;
 
 public class InteractionController : MonoBehaviour
 {
     [Header("Interaction Settings")]
     [SerializeField] private float interactionRange = 1.5f;
-
     [SerializeField] private LayerMask interactableLayer;
     [SerializeField] private GameObject interactionPrompt;
 
-    private IInteractable currentTarget;
-    private bool hasInteracted = false;
+    [Header("Keys")]
+    [Tooltip("Phím tương tác máy tính / Extract Data")]
+    [SerializeField] private KeyCode extractDataKey = KeyCode.E;
 
-    private void Update()
+    [Tooltip("Phím bấm nút mở cổng")]
+    [SerializeField] private KeyCode openGateKey = KeyCode.Q;
+
+    [Header("Prompt Text")]
+    [SerializeField] private string extractPromptText = "PRESS [E] TO EXTRACT DATA";
+    [SerializeField] private string openGatePromptText = "PRESS [Q] TO OPEN GATE";
+    [SerializeField] private string bothPromptText = "[E] EXTRACT DATA  |  [Q] OPEN GATE";
+
+    [Header("UI Reference")]
+    [SerializeField] private TerminalUI terminalUI;
+
+    private IInteractable currentDataTarget;
+    private GateButton currentGateButton;
+    private TMP_Text promptLabel;
+    private bool hasInteractedData = false;
+
+    private void Awake()
     {
-        DetectTarget();
-
-        if (currentTarget != null && Input.GetKeyDown(KeyCode.E))
+        if (interactionPrompt != null)
         {
-            currentTarget.Interact();
-            hasInteracted = true;
+            promptLabel = interactionPrompt.GetComponentInChildren<TMP_Text>(true);
+        }
+
+        if (terminalUI == null)
+        {
+            terminalUI = FindFirstObjectByType<TerminalUI>(FindObjectsInactive.Include);
         }
     }
 
-    private void DetectTarget()
+    private void Update()
     {
-        Collider2D hit = Physics2D.OverlapCircle(
+        // Nếu Terminal đang mở thì cho phép bấm E để Extract Data trực tiếp
+        if (terminalUI != null && terminalUI.IsOpen)
+        {
+            if (interactionPrompt != null)
+            {
+                interactionPrompt.SetActive(false);
+            }
+
+            if (Input.GetKeyDown(extractDataKey))
+            {
+                terminalUI.ExtractData();
+                hasInteractedData = true;
+            }
+            return;
+        }
+
+        DetectTargets();
+
+        if (currentDataTarget != null && Input.GetKeyDown(extractDataKey))
+        {
+            currentDataTarget.Interact();
+            hasInteractedData = true;
+        }
+
+        if (currentGateButton != null && !currentGateButton.IsActivated && Input.GetKeyDown(openGateKey))
+        {
+            currentGateButton.Interact();
+        }
+    }
+
+    private void DetectTargets()
+    {
+        Collider2D[] hits = Physics2D.OverlapCircleAll(
             transform.position,
             interactionRange,
             interactableLayer
         );
 
-        if (hit != null)
+        IInteractable closestData = null;
+        float closestDataDistSqr = float.PositiveInfinity;
+
+        GateButton closestButton = null;
+        float closestButtonDistSqr = float.PositiveInfinity;
+
+        Vector2 origin = transform.position;
+
+        for (int i = 0; i < hits.Length; i++)
         {
-            currentTarget = hit.GetComponent<IInteractable>();
-        }
-        else
-        {
-            currentTarget = null;
+            Collider2D hit = hits[i];
+            if (hit == null) continue;
+
+            float distSqr = ((Vector2)hit.transform.position - origin).sqrMagnitude;
+
+            GateButton gateButton = hit.GetComponent<GateButton>();
+            if (gateButton != null)
+            {
+                if (!gateButton.IsActivated && distSqr < closestButtonDistSqr)
+                {
+                    closestButton = gateButton;
+                    closestButtonDistSqr = distSqr;
+                }
+                continue;
+            }
+
+            IInteractable interactable = hit.GetComponent<IInteractable>();
+            if (interactable != null && distSqr < closestDataDistSqr)
+            {
+                closestData = interactable;
+                closestDataDistSqr = distSqr;
+            }
         }
 
-        if (currentTarget == null)
+        if (closestData == null)
         {
-            hasInteracted = false;
+            hasInteractedData = false;
         }
 
-        if (interactionPrompt != null)
+        currentDataTarget = closestData;
+        currentGateButton = closestButton;
+
+        UpdatePrompt();
+    }
+
+    private void UpdatePrompt()
+    {
+        if (interactionPrompt == null) return;
+
+        bool showData = currentDataTarget != null && !hasInteractedData;
+        bool showGate = currentGateButton != null && !currentGateButton.IsActivated;
+
+        interactionPrompt.SetActive(showData || showGate);
+
+        if (promptLabel == null) return;
+
+        if (showData && showGate)
         {
-            interactionPrompt.SetActive(currentTarget != null && !hasInteracted);
+            promptLabel.text = bothPromptText;
+        }
+        else if (showData)
+        {
+            promptLabel.text = extractPromptText;
+        }
+        else if (showGate)
+        {
+            promptLabel.text = openGatePromptText;
         }
     }
 
     private void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.cyan;
-
-        Gizmos.DrawWireSphere(
-            transform.position,
-            interactionRange
-        );
+        Gizmos.DrawWireSphere(transform.position, interactionRange);
     }
 }

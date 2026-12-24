@@ -120,7 +120,6 @@ public class CameraInteraction : MonoBehaviour
     {
         CameraDetection[] cameras =
             FindObjectsByType<CameraDetection>(
-                FindObjectsSortMode.None
             );
 
         nearestCamera = null;

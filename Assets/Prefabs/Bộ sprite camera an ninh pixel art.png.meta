@@ -1,0 +1,1603 @@
+fileFormatVersion: 2
+guid: b961bc78f460f0b48b0ec99790e84b9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2526577805106968784
+    second: "B\u1ED9 sprite camera an ninh pixel art_0"
+  - first:
+      213: -8560220128961413847
+    second: "B\u1ED9 sprite camera an ninh pixel art_1"
+  - first:
+      213: -7681662442401135109
+    second: "B\u1ED9 sprite camera an ninh pixel art_2"
+  - first:
+      213: -1301884770032140975
+    second: "B\u1ED9 sprite camera an ninh pixel art_3"
+  - first:
+      213: 5088253743743163516
+    second: "B\u1ED9 sprite camera an ninh pixel art_4"
+  - first:
+      213: -8403343541712145304
+    second: "B\u1ED9 sprite camera an ninh pixel art_5"
+  - first:
+      213: -2354767074825433118
+    second: "B\u1ED9 sprite camera an ninh pixel art_6"
+  - first:
+      213: -4673150243878353476
+    second: "B\u1ED9 sprite camera an ninh pixel art_7"
+  - first:
+      213: -4833568559109910752
+    second: "B\u1ED9 sprite camera an ninh pixel art_8"
+  - first:
+      213: 6390387518480217207
+    second: "B\u1ED9 sprite camera an ninh pixel art_9"
+  - first:
+      213: 223699523079010151
+    second: "B\u1ED9 sprite camera an ninh pixel art_10"
+  - first:
+      213: -2166977462643433684
+    second: "B\u1ED9 sprite camera an ninh pixel art_11"
+  - first:
+      213: 4184917256797619661
+    second: "B\u1ED9 sprite camera an ninh pixel art_12"
+  - first:
+      213: 903327097104687476
+    second: "B\u1ED9 sprite camera an ninh pixel art_13"
+  - first:
+      213: 6912179325351864783
+    second: "B\u1ED9 sprite camera an ninh pixel art_14"
+  - first:
+      213: 4958165245208290303
+    second: "B\u1ED9 sprite camera an ninh pixel art_15"
+  - first:
+      213: 8361776621275326740
+    second: "B\u1ED9 sprite camera an ninh pixel art_16"
+  - first:
+      213: 3539218249457211418
+    second: "B\u1ED9 sprite camera an ninh pixel art_17"
+  - first:
+      213: -4113339269427568401
+    second: "B\u1ED9 sprite camera an ninh pixel art_18"
+  - first:
+      213: -8168615039314231084
+    second: "B\u1ED9 sprite camera an ninh pixel art_19"
+  - first:
+      213: -8702008609573138676
+    second: "B\u1ED9 sprite camera an ninh pixel art_20"
+  - first:
+      213: -806568915181182973
+    second: "B\u1ED9 sprite camera an ninh pixel art_21"
+  - first:
+      213: 2044713327986285898
+    second: "B\u1ED9 sprite camera an ninh pixel art_22"
+  - first:
+      213: 3350804588026568196
+    second: "B\u1ED9 sprite camera an ninh pixel art_23"
+  - first:
+      213: -3855401451699979999
+    second: "B\u1ED9 sprite camera an ninh pixel art_24"
+  - first:
+      213: -3065349105263545808
+    second: "B\u1ED9 sprite camera an ninh pixel art_25"
+  - first:
+      213: 1854020184522886026
+    second: "B\u1ED9 sprite camera an ninh pixel art_26"
+  - first:
+      213: -5913064244597371763
+    second: "B\u1ED9 sprite camera an ninh pixel art_27"
+  - first:
+      213: 1542241912088486713
+    second: "B\u1ED9 sprite camera an ninh pixel art_28"
+  - first:
+      213: 2719752199495413685
+    second: "B\u1ED9 sprite camera an ninh pixel art_29"
+  - first:
+      213: -4285774308649227233
+    second: "B\u1ED9 sprite camera an ninh pixel art_30"
+  - first:
+      213: -7230449936182211840
+    second: "B\u1ED9 sprite camera an ninh pixel art_31"
+  - first:
+      213: 8499605949472792110
+    second: "B\u1ED9 sprite camera an ninh pixel art_32"
+  - first:
+      213: 2340566798081487479
+    second: "B\u1ED9 sprite camera an ninh pixel art_33"
+  - first:
+      213: 7444876178678887954
+    second: "B\u1ED9 sprite camera an ninh pixel art_34"
+  - first:
+      213: -1477520323586529425
+    second: "B\u1ED9 sprite camera an ninh pixel art_35"
+  - first:
+      213: 5275145876760212311
+    second: "B\u1ED9 sprite camera an ninh pixel art_36"
+  - first:
+      213: -1225847702110531464
+    second: "B\u1ED9 sprite camera an ninh pixel art_37"
+  - first:
+      213: 6951258998633450104
+    second: "B\u1ED9 sprite camera an ninh pixel art_38"
+  - first:
+      213: -714711373538668930
+    second: "B\u1ED9 sprite camera an ninh pixel art_39"
+  - first:
+      213: 4427722173101915228
+    second: "B\u1ED9 sprite camera an ninh pixel art_40"
+  - first:
+      213: -1697366738307948863
+    second: "B\u1ED9 sprite camera an ninh pixel art_41"
+  - first:
+      213: -4813199278595704580
+    second: "B\u1ED9 sprite camera an ninh pixel art_42"
+  - first:
+      213: 3025271869146233088
+    second: "B\u1ED9 sprite camera an ninh pixel art_43"
+  - first:
+      213: -1601027622966515147
+    second: "B\u1ED9 sprite camera an ninh pixel art_44"
+  - first:
+      213: -8428916951177221938
+    second: "B\u1ED9 sprite camera an ninh pixel art_45"
+  - first:
+      213: 4043745411410239432
+    second: "B\u1ED9 sprite camera an ninh pixel art_46"
+  - first:
+      213: 652574420531700500
+    second: "B\u1ED9 sprite camera an ninh pixel art_47"
+  - first:
+      213: 142848367424504907
+    second: "B\u1ED9 sprite camera an ninh pixel art_48"
+  - first:
+      213: 378182326338191381
+    second: "B\u1ED9 sprite camera an ninh pixel art_49"
+  - first:
+      213: 662002017636399085
+    second: "B\u1ED9 sprite camera an ninh pixel art_50"
+  - first:
+      213: 1795962817921674660
+    second: "B\u1ED9 sprite camera an ninh pixel art_51"
+  - first:
+      213: -3738143843369262720
+    second: "B\u1ED9 sprite camera an ninh pixel art_52"
+  - first:
+      213: -7671912953363228359
+    second: "B\u1ED9 sprite camera an ninh pixel art_53"
+  - first:
+      213: 3920403483007663888
+    second: "B\u1ED9 sprite camera an ninh pixel art_54"
+  - first:
+      213: 7212027411330995430
+    second: "B\u1ED9 sprite camera an ninh pixel art_55"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_0"
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 832
+        width: 105
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d879ca9025301320800000000000000
+      internalID: 2526577805106968784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_1"
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 864
+        width: 67
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d3b1e852df33980800000000000000
+      internalID: -8560220128961413847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_2"
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 850
+        width: 211
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5883435b0456590800000000000000
+      internalID: -7681662442401135109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_3"
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 824
+        width: 219
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d3eb703b6ceede0800000000000000
+      internalID: -1301884770032140975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_4"
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 746
+        width: 141
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7cdcda32db1d9640800000000000000
+      internalID: 5088253743743163516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_5"
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 896
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864bca65293516b80800000000000000
+      internalID: -8403343541712145304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_6"
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 908
+        width: 75
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef8e3052df225fd0800000000000000
+      internalID: -2354767074825433118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_7"
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 906
+        width: 155
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5c993dc92a52fb0800000000000000
+      internalID: -4673150243878353476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_8"
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 896
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02fc1cc3107bbecb0800000000000000
+      internalID: -4833568559109910752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_9"
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 864
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7747a1027973fa850800000000000000
+      internalID: 6390387518480217207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_10"
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 552
+        width: 275
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7677c81f78dba1300800000000000000
+      internalID: 223699523079010151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_11"
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 601
+        width: 299
+        height: 262
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f5cd69a795de1e0800000000000000
+      internalID: -2166977462643433684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_12"
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 848
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc503d98210d31a30800000000000000
+      internalID: 4184917256797619661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_13"
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 460
+        width: 287
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471e8e27533498c00800000000000000
+      internalID: 903327097104687476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_14"
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 764
+        width: 43
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9a56f597efcef50800000000000000
+      internalID: 6912179325351864783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_15"
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 534
+        width: 295
+        height: 305
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3e3526501fec440800000000000000
+      internalID: 4958165245208290303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_16"
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 490
+        width: 283
+        height: 343
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4192842d88ffa0470800000000000000
+      internalID: 8361776621275326740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_17"
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 790
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a181a7d0f34dd1130800000000000000
+      internalID: 3539218249457211418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_18"
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 739
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0ea155abb7ae6c0800000000000000
+      internalID: -4113339269427568401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_19"
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 547
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d003c2a6ef33ae80800000000000000
+      internalID: -8168615039314231084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_20"
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 552
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f800a56414c3780800000000000000
+      internalID: -8702008609573138676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_21"
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 159
+        width: 273
+        height: 326
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300e0c358dd7ec4f0800000000000000
+      internalID: -806568915181182973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_22"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 454
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d112e30f7406c10800000000000000
+      internalID: 2044713327986285898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_23"
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 466
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e921df403708e20800000000000000
+      internalID: 3350804588026568196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_24"
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 152
+        width: 305
+        height: 377
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129b5e47eccde7ac0800000000000000
+      internalID: -3855401451699979999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_25"
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 40
+        width: 327
+        height: 498
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032743cca31b575d0800000000000000
+      internalID: -3065349105263545808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_26"
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 458
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b04e8e88dcab910800000000000000
+      internalID: 1854020184522886026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_27"
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 160
+        width: 273
+        height: 381
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cc5b6f56390fda0800000000000000
+      internalID: -5913064244597371763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_28"
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 30
+        width: 289
+        height: 453
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933e0cf09d4276510800000000000000
+      internalID: 1542241912088486713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_29"
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 472
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfe20037308eb520800000000000000
+      internalID: 2719752199495413685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_30"
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 450
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ca77929fed584c0800000000000000
+      internalID: -4285774308649227233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_31"
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 286
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b0d93771848ab90800000000000000
+      internalID: -7230449936182211840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_32"
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 276
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e5f15049aa4f570800000000000000
+      internalID: 8499605949472792110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_33"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 258
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77278bc1a1d5b7020800000000000000
+      internalID: 2340566798081487479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_34"
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 270
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2163cea9073815760800000000000000
+      internalID: 7444876178678887954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_35"
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 240
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67643c081bce7be0800000000000000
+      internalID: -1477520323586529425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_36"
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 244
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753b8aad935153940800000000000000
+      internalID: 5275145876760212311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_37"
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 238
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87019fe720aecfee0800000000000000
+      internalID: -1225847702110531464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_38"
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 208
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ac84bda35d77060800000000000000
+      internalID: 6951258998633450104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_39"
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 200
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ecb4fdac5d416f0800000000000000
+      internalID: -714711373538668930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_40"
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 222
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c3cdb7bdd627d30800000000000000
+      internalID: 4427722173101915228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_41"
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 206
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce579dc1fdb178e0800000000000000
+      internalID: -1697366738307948863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_42"
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 202
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8f22ee1c4143db0800000000000000
+      internalID: -4813199278595704580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_43"
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 194
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00971758cbcebf920800000000000000
+      internalID: 3025271869146233088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_44"
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 174
+        width: 41
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a2e790cd108c9e0800000000000000
+      internalID: -1601027622966515147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_45"
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 184
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec820d3f0b8760b80800000000000000
+      internalID: -8428916951177221938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_46"
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 176
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf1939e6054e1830800000000000000
+      internalID: 4043745411410239432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_47"
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 179
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4136c4d5af86e0900800000000000000
+      internalID: 652574420531700500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_48"
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 178
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44051555df7bf100800000000000000
+      internalID: 142848367424504907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_49"
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 178
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51008b572d29f3500800000000000000
+      internalID: 378182326338191381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_50"
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 175
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de73fcdd357ef2900800000000000000
+      internalID: 662002017636399085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_51"
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 162
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ade700eaaa8ce810800000000000000
+      internalID: 1795962817921674660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_52"
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 162
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08169a0eaf17f1cc0800000000000000
+      internalID: -3738143843369262720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_53"
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 158
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939111301d3e78590800000000000000
+      internalID: -7671912953363228359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_54"
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 148
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f30e45232186630800000000000000
+      internalID: 3920403483007663888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1ED9 sprite camera an ninh pixel art_55"
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 30
+        width: 75
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e493ca38b4461460800000000000000
+      internalID: 7212027411330995430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7504b8d7a5d0fbd46bcf2a9b2c517af8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "B\u1ED9 sprite camera an ninh pixel art_0": 2526577805106968784
+      "B\u1ED9 sprite camera an ninh pixel art_1": -8560220128961413847
+      "B\u1ED9 sprite camera an ninh pixel art_10": 223699523079010151
+      "B\u1ED9 sprite camera an ninh pixel art_11": -2166977462643433684
+      "B\u1ED9 sprite camera an ninh pixel art_12": 4184917256797619661
+      "B\u1ED9 sprite camera an ninh pixel art_13": 903327097104687476
+      "B\u1ED9 sprite camera an ninh pixel art_14": 6912179325351864783
+      "B\u1ED9 sprite camera an ninh pixel art_15": 4958165245208290303
+      "B\u1ED9 sprite camera an ninh pixel art_16": 8361776621275326740
+      "B\u1ED9 sprite camera an ninh pixel art_17": 3539218249457211418
+      "B\u1ED9 sprite camera an ninh pixel art_18": -4113339269427568401
+      "B\u1ED9 sprite camera an ninh pixel art_19": -8168615039314231084
+      "B\u1ED9 sprite camera an ninh pixel art_2": -7681662442401135109
+      "B\u1ED9 sprite camera an ninh pixel art_20": -8702008609573138676
+      "B\u1ED9 sprite camera an ninh pixel art_21": -806568915181182973
+      "B\u1ED9 sprite camera an ninh pixel art_22": 2044713327986285898
+      "B\u1ED9 sprite camera an ninh pixel art_23": 3350804588026568196
+      "B\u1ED9 sprite camera an ninh pixel art_24": -3855401451699979999
+      "B\u1ED9 sprite camera an ninh pixel art_25": -3065349105263545808
+      "B\u1ED9 sprite camera an ninh pixel art_26": 1854020184522886026
+      "B\u1ED9 sprite camera an ninh pixel art_27": -5913064244597371763
+      "B\u1ED9 sprite camera an ninh pixel art_28": 1542241912088486713
+      "B\u1ED9 sprite camera an ninh pixel art_29": 2719752199495413685
+      "B\u1ED9 sprite camera an ninh pixel art_3": -1301884770032140975
+      "B\u1ED9 sprite camera an ninh pixel art_30": -4285774308649227233
+      "B\u1ED9 sprite camera an ninh pixel art_31": -7230449936182211840
+      "B\u1ED9 sprite camera an ninh pixel art_32": 8499605949472792110
+      "B\u1ED9 sprite camera an ninh pixel art_33": 2340566798081487479
+      "B\u1ED9 sprite camera an ninh pixel art_34": 7444876178678887954
+      "B\u1ED9 sprite camera an ninh pixel art_35": -1477520323586529425
+      "B\u1ED9 sprite camera an ninh pixel art_36": 5275145876760212311
+      "B\u1ED9 sprite camera an ninh pixel art_37": -1225847702110531464
+      "B\u1ED9 sprite camera an ninh pixel art_38": 6951258998633450104
+      "B\u1ED9 sprite camera an ninh pixel art_39": -714711373538668930
+      "B\u1ED9 sprite camera an ninh pixel art_4": 5088253743743163516
+      "B\u1ED9 sprite camera an ninh pixel art_40": 4427722173101915228
+      "B\u1ED9 sprite camera an ninh pixel art_41": -1697366738307948863
+      "B\u1ED9 sprite camera an ninh pixel art_42": -4813199278595704580
+      "B\u1ED9 sprite camera an ninh pixel art_43": 3025271869146233088
+      "B\u1ED9 sprite camera an ninh pixel art_44": -1601027622966515147
+      "B\u1ED9 sprite camera an ninh pixel art_45": -8428916951177221938
+      "B\u1ED9 sprite camera an ninh pixel art_46": 4043745411410239432
+      "B\u1ED9 sprite camera an ninh pixel art_47": 652574420531700500
+      "B\u1ED9 sprite camera an ninh pixel art_48": 142848367424504907
+      "B\u1ED9 sprite camera an ninh pixel art_49": 378182326338191381
+      "B\u1ED9 sprite camera an ninh pixel art_5": -8403343541712145304
+      "B\u1ED9 sprite camera an ninh pixel art_50": 662002017636399085
+      "B\u1ED9 sprite camera an ninh pixel art_51": 1795962817921674660
+      "B\u1ED9 sprite camera an ninh pixel art_52": -3738143843369262720
+      "B\u1ED9 sprite camera an ninh pixel art_53": -7671912953363228359
+      "B\u1ED9 sprite camera an ninh pixel art_54": 3920403483007663888
+      "B\u1ED9 sprite camera an ninh pixel art_55": 7212027411330995430
+      "B\u1ED9 sprite camera an ninh pixel art_6": -2354767074825433118
+      "B\u1ED9 sprite camera an ninh pixel art_7": -4673150243878353476
+      "B\u1ED9 sprite camera an ninh pixel art_8": -4833568559109910752
+      "B\u1ED9 sprite camera an ninh pixel art_9": 6390387518480217207
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

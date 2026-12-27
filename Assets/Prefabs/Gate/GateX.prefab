@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 2447064618648499689}
   - component: {fileID: 1158046555063583593}
   - component: {fileID: 5140266968111744940}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Gate
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -172,7 +172,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3977251269018723109}
   - component: {fileID: 8867579792185498499}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: GateX
   m_TagString: Untagged
   m_Icon: {fileID: 0}

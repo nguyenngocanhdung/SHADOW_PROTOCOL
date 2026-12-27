@@ -26,7 +26,6 @@ public class InteractionController : MonoBehaviour
     private IInteractable currentDataTarget;
     private GateButton currentGateButton;
     private TMP_Text promptLabel;
-    private bool hasInteractedData = false;
 
     private void Awake()
     {
@@ -54,7 +53,6 @@ public class InteractionController : MonoBehaviour
             if (Input.GetKeyDown(extractDataKey))
             {
                 terminalUI.ExtractData();
-                hasInteractedData = true;
             }
             return;
         }
@@ -64,7 +62,6 @@ public class InteractionController : MonoBehaviour
         if (currentDataTarget != null && Input.GetKeyDown(extractDataKey))
         {
             currentDataTarget.Interact();
-            hasInteractedData = true;
         }
 
         if (currentGateButton != null && !currentGateButton.IsActivated && Input.GetKeyDown(openGateKey))
@@ -107,17 +104,23 @@ public class InteractionController : MonoBehaviour
                 continue;
             }
 
+            ComputerInteractable computer = hit.GetComponent<ComputerInteractable>();
+            if (computer != null)
+            {
+                if (!computer.IsExtracted && distSqr < closestDataDistSqr)
+                {
+                    closestData = computer;
+                    closestDataDistSqr = distSqr;
+                }
+                continue;
+            }
+
             IInteractable interactable = hit.GetComponent<IInteractable>();
             if (interactable != null && distSqr < closestDataDistSqr)
             {
                 closestData = interactable;
                 closestDataDistSqr = distSqr;
             }
-        }
-
-        if (closestData == null)
-        {
-            hasInteractedData = false;
         }
 
         currentDataTarget = closestData;
@@ -130,7 +133,7 @@ public class InteractionController : MonoBehaviour
     {
         if (interactionPrompt == null) return;
 
-        bool showData = currentDataTarget != null && !hasInteractedData;
+        bool showData = currentDataTarget != null;
         bool showGate = currentGateButton != null && !currentGateButton.IsActivated;
 
         interactionPrompt.SetActive(showData || showGate);

@@ -33,6 +33,26 @@ public class PlayerMovement : MonoBehaviour
     {
         rb.linearVelocity = movement * moveSpeed;
     }
+
+    /// <summary>
+    /// Dừng nhân vật ngay lập tức (xoá input, vận tốc) và chuyển về animation Idle.
+    /// Gọi trước khi tắt script này (vd: mở Terminal) vì khi bị disable, Update/FixedUpdate
+    /// không còn chạy nên vận tốc cũ của Rigidbody2D sẽ giữ nguyên và nhân vật bị trôi.
+    /// </summary>
+    public void StopMovement()
+    {
+        movement = Vector2.zero;
+
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector2.zero;
+        }
+
+        if (animator != null)
+        {
+            UpdateAnimation();
+        }
+    }
     private string GetDirectionName(Vector2 direction)
     {
         int x = Mathf.RoundToInt(direction.x);

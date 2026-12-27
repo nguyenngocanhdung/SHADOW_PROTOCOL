@@ -14,6 +14,7 @@ public class GateButton : MonoBehaviour, IInteractable
     [SerializeField] private Color activatedColor = new Color(0.35f, 1f, 0.45f, 1f);
 
     private SpriteRenderer spriteRenderer;
+    private Animator animator;
     private bool isActivated;
 
     public bool IsActivated => isActivated;
@@ -21,6 +22,15 @@ public class GateButton : MonoBehaviour, IInteractable
     private void Awake()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
+        animator = GetComponent<Animator>();
+
+        // Giữ nút đứng yên ở frame 0 khi chưa bấm
+        if (animator != null)
+        {
+            animator.speed = 0f;
+            animator.Play(0, 0, 0f);
+            animator.Update(0f);
+        }
     }
 
     public void Interact()
@@ -56,6 +66,13 @@ public class GateButton : MonoBehaviour, IInteractable
         if (openedAny)
         {
             isActivated = true;
+
+            if (animator != null)
+            {
+                animator.speed = 1f;
+                animator.Play(0, 0, 0f);
+            }
+
             if (spriteRenderer != null)
             {
                 spriteRenderer.color = activatedColor;

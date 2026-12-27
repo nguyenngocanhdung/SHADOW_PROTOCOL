@@ -148,7 +148,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac762c6660f9bc84580a69bf8ef291b1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuController
-  gameplaySceneName: Lv1
+  mainMenuPanel: {fileID: 0}
+  levelSelectorPanel: {fileID: 0}
+  totalLevels: 10
+  levelScenePrefix: Lv
+  customLevelSceneNames: []
+  disableUnavailableLevels: 1
+  gridColumns: 5
+  cellSize: {x: 104, y: 104}
+  cellSpacing: {x: 24, y: 24}
+  panelBackgroundColor: {r: 0.06666667, g: 0.09803922, b: 0.15294118, a: 1}
+  levelButtonColor: {r: 0.11, g: 0.24, b: 0.38, a: 1}
+  lockedButtonColor: {r: 0.14, g: 0.17, b: 0.22, a: 0.75}
+  backButtonColor: {r: 0.28, g: 0.16, b: 0.19, a: 1}
 --- !u!4 &119423263
 Transform:
   m_ObjectHideFlags: 0
@@ -245,7 +257,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 1}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -385,11 +397,15 @@ MonoBehaviour:
     - rid: 6605451958945316947
       type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
-        m_SelectedHashCode: 0
+        m_SelectedHashCode: 4
         m_SelectedSource:
           rid: -2
         m_Provider2DCache:
-          rid: -2
+          rid: 6605451958945316949
+    - rid: 6605451958945316949
+      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_Cache: []
 --- !u!4 &619394802
 Transform:
   m_ObjectHideFlags: 0

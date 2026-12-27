@@ -1,40 +1,38 @@
-using System;
-using UnityEngine;
 
-/// <summary>
-/// Trung tâm báo động của toàn map: bất kỳ Guard hoặc Camera nào phát hiện Player
-/// đều gọi AlarmSystem.Instance.TriggerAlarm(vị trí) để báo động.
-///
-/// Các hệ thống khác (GuardAI, UI, âm thanh...) đăng ký lắng nghe sự kiện
-/// OnAlarmTriggered / OnAlarmCleared để phản ứng (ví dụ: các Guard khác chạy tới
-/// vị trí báo động để hỗ trợ kiểm tra, hoặc UI hiển thị trạng thái báo động).
-///
-/// Đặt script này trên 1 GameObject duy nhất trong Scene (ví dụ "GameManager" hoặc
-/// "AlarmSystem"), KHÔNG đặt trên nhiều object cùng lúc.
-/// </summary>
+using UnityEngine;
+using System;
+using System.Collections.Generic;
+
 public class AlarmSystem : MonoBehaviour
 {
+    // ==================================
+    // SINGLETON
+    // ==================================
+
     public static AlarmSystem Instance { get; private set; }
 
-    [Header("Thời gian")]
-    [Tooltip("Nếu không có Guard/Camera nào báo động thêm trong khoảng thời gian này, báo động tự tắt")]
-    [SerializeField] private float alarmCooldown = 5f;
+    [Header("Alarm Status")]
+    public bool isAlarmActive = false;
 
-    public bool IsAlarmActive { get; private set; }
-    public Vector2 AlarmPosition { get; private set; }
+    private HashSet<CameraDetection> detectingCameras =
+        new HashSet<CameraDetection>();
 
-    /// <summary>Được gọi khi báo động vừa được kích hoạt (hoặc cập nhật vị trí mới). Tham số: vị trí báo động.</summary>
-    public event Action<Vector2> OnAlarmTriggered;
+    public event Action OnAlarmActivated;
+    public event Action OnAlarmDeactivated;
 
-    /// <summary>Được gọi khi báo động tắt (hết cooldown, không ai phát hiện thêm Player).</summary>
-    public event Action OnAlarmCleared;
-
-    private float cooldownTimer;
+    // ==================================
+    // AWAKE
+    // ==================================
 
     private void Awake()
     {
         if (Instance != null && Instance != this)
         {
+            Debug.LogWarning(
+                "Da ton tai mot AlarmSystem khac trong Scene!",
+                this
+            );
+
             Destroy(gameObject);
             return;
         }
@@ -42,46 +40,138 @@ public class AlarmSystem : MonoBehaviour
         Instance = this;
     }
 
-    private void Update()
-    {
-        if (!IsAlarmActive) return;
+    // ==================================
+    // TRIGGER ALARM
+    // ==================================
 
-        cooldownTimer += Time.deltaTime;
-        if (cooldownTimer >= alarmCooldown)
+    public void TriggerAlarm(Vector3 playerPosition)
+    {
+        if (!isAlarmActive)
         {
-            ClearAlarm();
+            ActivateAlarm();
+        }
+
+        Debug.Log(
+            "ALARM: PLAYER DETECTED AT " + playerPosition
+        );
+    }
+
+    // ==================================
+    // CAMERA DETECTION
+    // ==================================
+
+    public void SetCameraDetection(
+        CameraDetection camera,
+        bool detected)
+    {
+        if (camera == null)
+            return;
+
+        if (detected)
+        {
+            detectingCameras.Add(camera);
+        }
+        else
+        {
+            detectingCameras.Remove(camera);
+        }
+
+        UpdateAlarmStatus();
+    }
+
+    // ==================================
+    // UPDATE ALARM STATUS
+    // ==================================
+
+    private void UpdateAlarmStatus()
+    {
+        bool shouldAlarm = detectingCameras.Count > 0;
+
+        if (shouldAlarm && !isAlarmActive)
+        {
+            ActivateAlarm();
+        }
+        else if (!shouldAlarm && isAlarmActive)
+        {
+            DeactivateAlarm();
         }
     }
 
-    /// <summary>
-    /// Gọi hàm này từ GuardAI hoặc SecurityCamera khi phát hiện Player.
-    /// Có thể gọi nhiều lần liên tục (mỗi lần phát hiện sẽ reset lại bộ đếm thời gian tắt báo động).
-    /// </summary>
-    public void TriggerAlarm(Vector2 position)
+    // ==================================
+    // ACTIVATE ALARM
+    // ==================================
+
+    public void ActivateAlarm()
     {
-        bool isNewAlarm = !IsAlarmActive;
+        if (isAlarmActive)
+            return;
 
-        IsAlarmActive = true;
-        AlarmPosition = position;
-        cooldownTimer = 0f;
+        isAlarmActive = true;
 
-        OnAlarmTriggered?.Invoke(position);
+        Debug.Log("ALARM: PLAYER DETECTED!");
 
-        if (isNewAlarm)
-        {
-            Debug.Log("[AlarmSystem] Báo động được kích hoạt tại: " + position);
-        }
+        OnAlarmActivated?.Invoke();
     }
 
-    /// <summary>Tắt báo động thủ công (ví dụ khi Player thoát khỏi căn cứ thành công).</summary>
-    public void ClearAlarm()
+    // ==================================
+    // DEACTIVATE ALARM
+    // ==================================
+
+    public void DeactivateAlarm()
     {
-        if (!IsAlarmActive) return;
+        if (!isAlarmActive)
+            return;
 
-        IsAlarmActive = false;
-        cooldownTimer = 0f;
-        OnAlarmCleared?.Invoke();
+        isAlarmActive = false;
 
-        Debug.Log("[AlarmSystem] Báo động đã tắt.");
+        Debug.Log("ALARM: PLAYER SAFE!");
+
+        OnAlarmDeactivated?.Invoke();
+    }
+
+    // ==================================
+    // CHECK ALARM
+    // ==================================
+
+    public bool IsAlarmActive()
+    {
+        return isAlarmActive;
+    }
+
+    // ==================================
+    // RESET ALARM
+    // ==================================
+
+    public void ResetAlarm()
+    {
+        detectingCameras.Clear();
+
+        DeactivateAlarm();
+    }
+
+    // ==================================
+    // REMOVE CAMERA
+    // ==================================
+
+    public void RemoveCamera(CameraDetection camera)
+    {
+        if (camera == null)
+            return;
+
+        detectingCameras.Remove(camera);
+
+        UpdateAlarmStatus();
+    }
+
+    // ==================================
+    // CLEANUP
+    // ==================================
+
+    private void OnDestroy()
+    {
+        if (Instance == this)
+        {
+            Instance = null;
+        }
     }
 }

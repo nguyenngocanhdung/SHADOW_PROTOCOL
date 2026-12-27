@@ -594,9 +594,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 7100000031}
-        m_TargetAssemblyTypeName: GameOverUI, Assembly-CSharp
-        m_MethodName: RetryGame
+      - m_Target: {fileID: 7100000033}
+        m_TargetAssemblyTypeName: MissionManager, Assembly-CSharp
+        m_MethodName: LoadNextLevel
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1079,7 +1079,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: RETRY
+  m_text: NEXT LEVEL
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -6266,7 +6266,7 @@ MonoBehaviour:
   notificationText: {fileID: 0}
   notificationDuration: 2.5
   incompleteMessageFormat: DATA INCOMPLETE ({0}/{1})! EXTRACT ALL COMPUTERS FIRST
-  victoryPanel: {fileID: 0}
+  victoryPanel: {fileID: 1197827490}
   levelSelectorSceneName: 
   nextSceneName: Lv2
 --- !u!4 &7100000034

@@ -139,6 +139,7 @@ public class MissionManager : MonoBehaviour
 
     public void LoadLevelSelector()
     {
+        MainMenuController.OpenLevelSelectorOnLoad = true;
         LoadSceneSafe(levelSelectorSceneName, "Level Selector");
     }
 

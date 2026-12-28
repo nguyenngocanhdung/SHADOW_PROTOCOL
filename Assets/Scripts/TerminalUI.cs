@@ -7,11 +7,13 @@ public class TerminalUI : MonoBehaviour
     [SerializeField] private GameObject terminalPanel;
     [SerializeField] private PlayerMovement playerMovement;
     [SerializeField] private bool closeOnExtract = true;
+    [SerializeField] private bool pauseGameWhileOpen = true;
 
     [Header("Mission")]
     [SerializeField] private MissionManager missionManager;
 
     private ComputerInteractable currentComputer;
+    private bool didPauseGame;
 
     private void Awake()
     {
@@ -23,6 +25,15 @@ public class TerminalUI : MonoBehaviour
         if (missionManager == null)
         {
             missionManager = FindFirstObjectByType<MissionManager>();
+        }
+    }
+
+    private void OnDestroy()
+    {
+        if (didPauseGame)
+        {
+            didPauseGame = false;
+            Time.timeScale = 1f;
         }
     }
 
@@ -53,6 +64,12 @@ public class TerminalUI : MonoBehaviour
             playerMovement.enabled = false;
         }
 
+        if (pauseGameWhileOpen)
+        {
+            Time.timeScale = 0f;
+            didPauseGame = true;
+        }
+
         Debug.Log("NEXUS TERMINAL OPENED");
     }
 
@@ -65,9 +82,26 @@ public class TerminalUI : MonoBehaviour
             terminalPanel.SetActive(false);
         }
 
+        if (didPauseGame)
+        {
+            didPauseGame = false;
+            bool isPauseMenuOpen = missionManager != null && missionManager.IsPaused;
+            if (!isPauseMenuOpen)
+            {
+                Time.timeScale = 1f;
+            }
+        }
+
         if (playerMovement != null)
         {
-            playerMovement.enabled = true;
+            PlayerHealth health = playerMovement.GetComponent<PlayerHealth>();
+            bool isDead = health != null && health.IsDead;
+            bool isMissionDone = missionManager != null && missionManager.missionCompleted;
+
+            if (!isDead && !isMissionDone)
+            {
+                playerMovement.enabled = true;
+            }
         }
 
         Debug.Log("NEXUS TERMINAL CLOSED");

@@ -81,6 +81,8 @@ public class GuardAI : MonoBehaviour
 
     private void Update()
     {
+        if (Time.timeScale == 0f) return;
+
         bool canSeePlayer = detection.CanSeePlayer(out Transform seenPlayer);
 
         if (canSeePlayer)
@@ -161,6 +163,32 @@ public class GuardAI : MonoBehaviour
         else
         {
             movement.MoveTowardsChase(playerTransform.position);
+        }
+    }
+
+    /// <summary>
+    /// Dừng và vô hiệu hóa toàn bộ Guard + xóa đạn đang bay (dùng khi Player chết hoặc đã thắng màn).
+    /// </summary>
+    public static void FreezeAllGuards()
+    {
+        GuardAI[] guards = FindObjectsByType<GuardAI>(FindObjectsSortMode.None);
+        for (int i = 0; i < guards.Length; i++)
+        {
+            GuardAI guard = guards[i];
+            if (guard == null) continue;
+
+            guard.laser?.CancelLaser();
+            guard.movement?.Stop();
+            guard.enabled = false;
+        }
+
+        Bullet[] bullets = FindObjectsByType<Bullet>(FindObjectsSortMode.None);
+        for (int i = 0; i < bullets.Length; i++)
+        {
+            if (bullets[i] != null)
+            {
+                Destroy(bullets[i].gameObject);
+            }
         }
     }
 }

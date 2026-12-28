@@ -273,6 +273,7 @@ MonoBehaviour:
   bulletSpeed: 4.5
   bulletDamage: 10
   fireCooldown: 1.5
+  shootClip: {fileID: 8300000, guid: 9d0eb2b3341725441b17d405c7352716, type: 3}
 --- !u!114 &1874496364000000001
 MonoBehaviour:
   m_ObjectHideFlags: 0

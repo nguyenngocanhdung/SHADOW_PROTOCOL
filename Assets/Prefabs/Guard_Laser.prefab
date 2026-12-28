@@ -270,7 +270,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GuardLaser
   muzzle: {fileID: 0}
   maxLaserDistance: 12
-  laserDamage: 1
+  laserDamage: 25
   chargeTime: 0.55
   beamDuration: 0.2
   fireCooldown: 1.8
@@ -286,6 +286,7 @@ MonoBehaviour:
   playerMask:
     serializedVersion: 2
     m_Bits: 256
+  laserFireClip: {fileID: 8300000, guid: 3e8848d739587d945be9a68a1301c131, type: 3}
 --- !u!114 &1874496364000000003
 MonoBehaviour:
   m_ObjectHideFlags: 0

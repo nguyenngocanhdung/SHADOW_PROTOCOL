@@ -14,6 +14,8 @@ public class AudioManager : MonoBehaviour
     public AudioClip alarmClip;
     public AudioClip victoryClip;
     public AudioClip gameOverClip;
+    public AudioClip guardShootClip;
+    public AudioClip guardLaserClip;
 
     private void Awake()
     {
@@ -57,6 +59,16 @@ public class AudioManager : MonoBehaviour
     {
         SetAlarmSound(false);
         PlaySFX(gameOverClip);
+    }
+
+    public void PlayGuardShoot()
+    {
+        PlaySFX(guardShootClip);
+    }
+
+    public void PlayGuardLaser()
+    {
+        PlaySFX(guardLaserClip);
     }
 
     public void SetAlarmSound(bool isAlarmActive)

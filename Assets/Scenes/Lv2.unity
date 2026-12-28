@@ -1310,7 +1310,7 @@ GameObject:
   - component: {fileID: 1052939868}
   - component: {fileID: 1052939867}
   - component: {fileID: 1052939866}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Props
   m_TagString: Untagged
   m_Icon: {fileID: 0}

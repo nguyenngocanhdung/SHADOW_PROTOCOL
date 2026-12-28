@@ -42,7 +42,7 @@ public class InteractionController : MonoBehaviour
 
     private void Update()
     {
-        // Nếu Terminal đang mở thì cho phép bấm E để Extract Data trực tiếp
+        // Nếu Terminal đang mở thì vẫn cho phép bấm E để Extract Data (kể cả khi game đang dừng Time.timeScale = 0)
         if (terminalUI != null && terminalUI.IsOpen)
         {
             if (interactionPrompt != null)
@@ -56,6 +56,8 @@ public class InteractionController : MonoBehaviour
             }
             return;
         }
+
+        if (Time.timeScale == 0f) return;
 
         DetectTargets();
 
@@ -152,6 +154,19 @@ public class InteractionController : MonoBehaviour
         {
             promptLabel.text = openGatePromptText;
         }
+    }
+
+    public void DisableInteraction()
+    {
+        currentDataTarget = null;
+        currentGateButton = null;
+
+        if (interactionPrompt != null)
+        {
+            interactionPrompt.SetActive(false);
+        }
+
+        enabled = false;
     }
 
     private void OnDrawGizmosSelected()

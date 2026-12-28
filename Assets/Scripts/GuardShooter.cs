@@ -25,6 +25,10 @@ public class GuardShooter : MonoBehaviour
     [Tooltip("Số giây tối thiểu giữa 2 phát bắn liên tiếp")]
     [SerializeField] private float fireCooldown = 1.5f;
 
+    [Header("Âm thanh")]
+    [Tooltip("Âm thanh bắn đạn (để trống sẽ dùng Guard Shoot Clip trên AudioManager)")]
+    [SerializeField] private AudioClip shootClip;
+
     private float lastShotTime = -999f;
 
     public bool IsOnCooldown => Time.time - lastShotTime < fireCooldown;
@@ -48,6 +52,14 @@ public class GuardShooter : MonoBehaviour
 
         Bullet bullet = Instantiate(bulletPrefab, spawnPosition, Quaternion.identity);
         bullet.Fire(direction, bulletSpeed, bulletDamage, gameObject);
+
+        if (AudioManager.Instance != null)
+        {
+            if (shootClip != null)
+                AudioManager.Instance.PlaySFX(shootClip);
+            else
+                AudioManager.Instance.PlayGuardShoot();
+        }
 
         return true;
     }

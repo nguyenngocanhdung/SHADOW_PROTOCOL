@@ -53,6 +53,8 @@ MonoBehaviour:
   alarmClip: {fileID: 0}
   victoryClip: {fileID: 0}
   gameOverClip: {fileID: 8300000, guid: c28bbec92e5f0de448e448cd155ca954, type: 3}
+  guardShootClip: {fileID: 8300000, guid: 9d0eb2b3341725441b17d405c7352716, type: 3}
+  guardLaserClip: {fileID: 8300000, guid: 3e8848d739587d945be9a68a1301c131, type: 3}
 --- !u!82 &4539261247459394623
 AudioSource:
   m_ObjectHideFlags: 0

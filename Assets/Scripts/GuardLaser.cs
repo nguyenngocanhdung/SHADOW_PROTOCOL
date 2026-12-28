@@ -45,8 +45,13 @@ public class GuardLaser : MonoBehaviour
     [Tooltip("Layer của Player")]
     [SerializeField] private LayerMask playerMask;
 
+    [Header("Âm thanh")]
+    [Tooltip("Âm thanh bắn tia laze (để trống sẽ dùng Guard Laser Clip trên AudioManager)")]
+    [SerializeField] private AudioClip laserFireClip;
+
     private float lastShotTime = -999f;
     private Coroutine laserCoroutine;
+    private Material runtimeLineMaterial;
 
     public bool IsFiring => laserCoroutine != null;
     public bool IsOnCooldown => Time.time - lastShotTime < fireCooldown;
@@ -78,7 +83,17 @@ public class GuardLaser : MonoBehaviour
         Shader shader = Shader.Find("Sprites/Default");
         if (shader != null)
         {
-            lineRenderer.material = new Material(shader);
+            runtimeLineMaterial = new Material(shader);
+            lineRenderer.material = runtimeLineMaterial;
+        }
+    }
+
+    private void OnDestroy()
+    {
+        if (runtimeLineMaterial != null)
+        {
+            Destroy(runtimeLineMaterial);
+            runtimeLineMaterial = null;
         }
     }
 
@@ -136,12 +151,23 @@ public class GuardLaser : MonoBehaviour
         // 2. Giai đoạn bắn tia laze thật
         SetLineVisual(beamWidth, beamColor);
         UpdateBeamEndpoints(lockedDirection, out Vector2 origin, out float beamLength);
+        PlayLaserSound();
         CheckPlayerHit(origin, lockedDirection, beamLength);
 
         yield return new WaitForSeconds(beamDuration);
 
         lineRenderer.enabled = false;
         laserCoroutine = null;
+    }
+
+    private void PlayLaserSound()
+    {
+        if (AudioManager.Instance == null) return;
+
+        if (laserFireClip != null)
+            AudioManager.Instance.PlaySFX(laserFireClip);
+        else
+            AudioManager.Instance.PlayGuardLaser();
     }
 
     private void SetLineVisual(float width, Color color)

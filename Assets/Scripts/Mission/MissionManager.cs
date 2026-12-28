@@ -4,6 +4,7 @@ using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class MissionManager : MonoBehaviour
 {
@@ -36,13 +37,20 @@ public class MissionManager : MonoBehaviour
     [Tooltip("Tên scene màn kế tiếp (tùy chọn, dùng cho nút Next Level trên Victory Panel).")]
     [SerializeField] private string nextSceneName;
 
+    [Header("Pause Menu")]
+    [Tooltip("Bật cho phép bấm ESC để mở menu Tạm dừng (hoặc đóng Terminal nếu đang mở).")]
+    [SerializeField] private bool enablePauseMenu = true;
+    [SerializeField] private GameObject pausePanel;
+
     private int extractedCount;
     private int totalComputers = 1;
     private Coroutine notificationCoroutine;
+    private bool isPaused;
 
     public int ExtractedCount => extractedCount;
     public int TotalComputers => totalComputers;
     public bool AllDataExtracted => extractedCount >= totalComputers;
+    public bool IsPaused => isPaused;
 
     public event Action<int, int> OnProgressChanged;
     public event Action<string> OnExitBlocked;
@@ -50,6 +58,9 @@ public class MissionManager : MonoBehaviour
 
     private void Awake()
     {
+        Time.timeScale = 1f;
+        isPaused = false;
+
         if (autoCountComputersInScene)
         {
             int found = FindObjectsByType<ComputerInteractable>(FindObjectsSortMode.None).Length;
@@ -65,8 +76,57 @@ public class MissionManager : MonoBehaviour
             notificationText = notificationPanel.GetComponentInChildren<TMP_Text>(true);
         }
 
+        if (pausePanel != null)
+        {
+            pausePanel.SetActive(false);
+        }
+
         HideNotification();
         UpdateObjectiveUI();
+    }
+
+    private void Update()
+    {
+        if (!enablePauseMenu || !Input.GetKeyDown(KeyCode.Escape))
+        {
+            return;
+        }
+
+        if (missionCompleted)
+        {
+            return;
+        }
+
+        PlayerHealth playerHealth = FindFirstObjectByType<PlayerHealth>();
+        if (playerHealth != null && playerHealth.IsDead)
+        {
+            return;
+        }
+
+        // Nếu đang mở Terminal thì bấm ESC để đóng Terminal trước
+        TerminalUI terminalUI = FindFirstObjectByType<TerminalUI>(FindObjectsInactive.Include);
+        if (!isPaused && terminalUI != null && terminalUI.IsOpen)
+        {
+            terminalUI.CloseTerminal();
+            return;
+        }
+
+        if (isPaused)
+        {
+            ResumeGame();
+        }
+        else
+        {
+            PauseGame();
+        }
+    }
+
+    private void OnDestroy()
+    {
+        if (isPaused)
+        {
+            Time.timeScale = 1f;
+        }
     }
 
     public bool CompleteDataExtraction()
@@ -103,6 +163,12 @@ public class MissionManager : MonoBehaviour
             return;
         }
 
+        PlayerHealth playerHealth = FindFirstObjectByType<PlayerHealth>();
+        if (playerHealth != null && playerHealth.IsDead)
+        {
+            return;
+        }
+
         if (!AllDataExtracted)
         {
             string message = string.Format(incompleteMessageFormat, extractedCount, totalComputers);
@@ -113,7 +179,33 @@ public class MissionManager : MonoBehaviour
         }
 
         missionCompleted = true;
+
+        if (isPaused)
+        {
+            ResumeGame();
+        }
+
         HideNotification();
+
+        // Miễn sát thương để đạn bay lạc không bật chồng GameOver lên Victory
+        if (playerHealth != null)
+        {
+            playerHealth.SetInvulnerable(true);
+        }
+
+        // Đóng Terminal nếu đang mở
+        TerminalUI terminalUI = FindFirstObjectByType<TerminalUI>(FindObjectsInactive.Include);
+        if (terminalUI != null && terminalUI.IsOpen)
+        {
+            terminalUI.CloseTerminal();
+        }
+
+        // Khóa tương tác (E/Q) và ẩn prompt
+        InteractionController interaction = FindFirstObjectByType<InteractionController>();
+        if (interaction != null)
+        {
+            interaction.DisableInteraction();
+        }
 
         // Dừng di chuyển nhân vật khi đã thắng màn
         PlayerMovement playerMovement = FindFirstObjectByType<PlayerMovement>();
@@ -122,6 +214,9 @@ public class MissionManager : MonoBehaviour
             playerMovement.StopMovement();
             playerMovement.enabled = false;
         }
+
+        // Dừng toàn bộ Guard và xóa đạn đang bay
+        GuardAI.FreezeAllGuards();
 
         Debug.Log("MISSION COMPLETED! KAI ESCAPED SUCCESSFULLY!");
 
@@ -138,8 +233,34 @@ public class MissionManager : MonoBehaviour
         OnMissionCompleted?.Invoke();
     }
 
+    public void PauseGame()
+    {
+        if (isPaused || missionCompleted) return;
+
+        EnsurePauseUI();
+        if (pausePanel == null) return;
+
+        isPaused = true;
+        Time.timeScale = 0f;
+        pausePanel.SetActive(true);
+        pausePanel.transform.SetAsLastSibling();
+    }
+
+    public void ResumeGame()
+    {
+        if (!isPaused) return;
+
+        isPaused = false;
+        Time.timeScale = 1f;
+        if (pausePanel != null)
+        {
+            pausePanel.SetActive(false);
+        }
+    }
+
     public void LoadMainMenu()
     {
+        isPaused = false;
         MainMenuController.OpenLevelSelectorOnLoad = false;
         string targetScene = string.IsNullOrEmpty(levelSelectorSceneName) ? "MainMenu" : levelSelectorSceneName;
         LoadSceneSafe(targetScene, "Main Menu");
@@ -147,17 +268,20 @@ public class MissionManager : MonoBehaviour
 
     public void LoadLevelSelector()
     {
+        isPaused = false;
         MainMenuController.OpenLevelSelectorOnLoad = true;
         LoadSceneSafe(levelSelectorSceneName, "Level Selector");
     }
 
     public void LoadNextLevel()
     {
+        isPaused = false;
         LoadSceneSafe(nextSceneName, "Next Level");
     }
 
     public void ReplayLevel()
     {
+        isPaused = false;
         LoadSceneSafe(SceneManager.GetActiveScene().name, "Current Level");
     }
 
@@ -190,6 +314,8 @@ public class MissionManager : MonoBehaviour
 
     private void ShowNotification(string message)
     {
+        EnsureNotificationUI();
+
         if (notificationText != null)
         {
             notificationText.text = message;
@@ -198,6 +324,7 @@ public class MissionManager : MonoBehaviour
         if (notificationPanel != null)
         {
             notificationPanel.SetActive(true);
+            notificationPanel.transform.SetAsLastSibling();
         }
         else if (notificationText != null)
         {
@@ -238,6 +365,214 @@ public class MissionManager : MonoBehaviour
         {
             notificationText.gameObject.SetActive(false);
         }
+    }
+
+    // --- Tự động tạo Banner cảnh báo & Pause Panel theo style chiến thuật nếu scene chưa gán ---
+
+    private Canvas FindSceneCanvas()
+    {
+        if (victoryPanel != null)
+        {
+            Canvas c = victoryPanel.GetComponentInParent<Canvas>();
+            if (c != null) return c;
+        }
+
+        if (objectiveText != null)
+        {
+            Canvas c = objectiveText.GetComponentInParent<Canvas>();
+            if (c != null) return c;
+        }
+
+        return FindFirstObjectByType<Canvas>();
+    }
+
+    private void EnsureNotificationUI()
+    {
+        if (notificationPanel != null || notificationText != null) return;
+
+        Canvas canvas = FindSceneCanvas();
+        if (canvas == null) return;
+
+        TMP_FontAsset font = objectiveText != null
+            ? objectiveText.font
+            : canvas.GetComponentInChildren<TMP_Text>(true)?.font;
+
+        GameObject panel = new GameObject("ExitNotificationPanel", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Outline));
+        panel.transform.SetParent(canvas.transform, false);
+
+        RectTransform rect = panel.GetComponent<RectTransform>();
+        rect.anchorMin = new Vector2(0.5f, 1f);
+        rect.anchorMax = new Vector2(0.5f, 1f);
+        rect.pivot = new Vector2(0.5f, 1f);
+        rect.anchoredPosition = new Vector2(0f, -86f);
+        rect.sizeDelta = new Vector2(680f, 54f);
+
+        Image bg = panel.GetComponent<Image>();
+        bg.color = new Color(0.16f, 0.04f, 0.06f, 0.92f);
+        bg.raycastTarget = false;
+
+        Outline outline = panel.GetComponent<Outline>();
+        outline.effectColor = new Color(0.97f, 0.44f, 0.44f, 0.85f);
+        outline.effectDistance = new Vector2(1.5f, -1.5f);
+
+        GameObject textObj = new GameObject("NotificationText", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
+        textObj.transform.SetParent(panel.transform, false);
+
+        RectTransform textRect = textObj.GetComponent<RectTransform>();
+        textRect.anchorMin = Vector2.zero;
+        textRect.anchorMax = Vector2.one;
+        textRect.offsetMin = new Vector2(16f, 4f);
+        textRect.offsetMax = new Vector2(-16f, -4f);
+
+        TextMeshProUGUI tmp = textObj.GetComponent<TextMeshProUGUI>();
+        tmp.fontSize = 20f;
+        tmp.fontStyle = FontStyles.Bold;
+        tmp.color = new Color(1f, 0.82f, 0.45f, 1f);
+        tmp.alignment = TextAlignmentOptions.Center;
+        tmp.enableAutoSizing = true;
+        tmp.fontSizeMin = 14f;
+        tmp.fontSizeMax = 22f;
+        tmp.raycastTarget = false;
+        if (font != null) tmp.font = font;
+
+        panel.SetActive(false);
+        notificationPanel = panel;
+        notificationText = tmp;
+    }
+
+    private void EnsurePauseUI()
+    {
+        if (pausePanel != null) return;
+
+        Canvas canvas = FindSceneCanvas();
+        if (canvas == null) return;
+
+        TMP_FontAsset font = objectiveText != null
+            ? objectiveText.font
+            : canvas.GetComponentInChildren<TMP_Text>(true)?.font;
+
+        Sprite buttonSprite = canvas.GetComponentInChildren<Button>(true)?.GetComponent<Image>()?.sprite;
+
+        GameObject overlay = new GameObject("PausePanel", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+        overlay.transform.SetParent(canvas.transform, false);
+
+        RectTransform overlayRect = overlay.GetComponent<RectTransform>();
+        overlayRect.anchorMin = Vector2.zero;
+        overlayRect.anchorMax = Vector2.one;
+        overlayRect.offsetMin = Vector2.zero;
+        overlayRect.offsetMax = Vector2.zero;
+        overlay.GetComponent<Image>().color = new Color(0.02f, 0.04f, 0.08f, 0.78f);
+
+        GameObject card = new GameObject("PauseCard", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Outline), typeof(VerticalLayoutGroup));
+        card.transform.SetParent(overlay.transform, false);
+
+        RectTransform cardRect = card.GetComponent<RectTransform>();
+        cardRect.anchorMin = new Vector2(0.5f, 0.5f);
+        cardRect.anchorMax = new Vector2(0.5f, 0.5f);
+        cardRect.pivot = new Vector2(0.5f, 0.5f);
+        cardRect.anchoredPosition = Vector2.zero;
+        cardRect.sizeDelta = new Vector2(400f, 360f);
+
+        card.GetComponent<Image>().color = new Color(0.039f, 0.067f, 0.118f, 0.96f);
+
+        Outline cardOutline = card.GetComponent<Outline>();
+        cardOutline.effectColor = new Color(0f, 0.898f, 1f, 0.55f);
+        cardOutline.effectDistance = new Vector2(2f, -2f);
+
+        VerticalLayoutGroup layout = card.GetComponent<VerticalLayoutGroup>();
+        layout.padding = new RectOffset(40, 40, 32, 32);
+        layout.spacing = 16f;
+        layout.childAlignment = TextAnchor.MiddleCenter;
+        layout.childControlWidth = true;
+        layout.childControlHeight = true;
+        layout.childForceExpandWidth = false;
+        layout.childForceExpandHeight = false;
+
+        CreatePauseLabel(card.transform, "PauseTitle", "PAUSED", 34f, Color.white, 48f, font);
+
+        Button resumeBtn = CreatePauseButton(card.transform, "Button_Resume", "RESUME", new Color(0.063f, 0.24f, 0.36f, 0.98f), buttonSprite, font);
+        resumeBtn.onClick.AddListener(ResumeGame);
+
+        Button restartBtn = CreatePauseButton(card.transform, "Button_Restart", "RESTART LEVEL", new Color(0.11f, 0.17f, 0.26f, 0.98f), buttonSprite, font);
+        restartBtn.onClick.AddListener(ReplayLevel);
+
+        Button menuBtn = CreatePauseButton(card.transform, "Button_PauseMainMenu", "MAIN MENU", new Color(0.24f, 0.12f, 0.15f, 0.98f), buttonSprite, font);
+        menuBtn.onClick.AddListener(LoadMainMenu);
+
+        CreatePauseLabel(card.transform, "PauseHint", "PRESS [ESC] TO RESUME", 13f, new Color(0.58f, 0.64f, 0.72f, 0.9f), 20f, font);
+
+        overlay.SetActive(false);
+        pausePanel = overlay;
+    }
+
+    private static void CreatePauseLabel(Transform parent, string name, string text, float fontSize, Color color, float height, TMP_FontAsset font)
+    {
+        GameObject obj = new GameObject(name, typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI), typeof(LayoutElement));
+        obj.transform.SetParent(parent, false);
+
+        TextMeshProUGUI tmp = obj.GetComponent<TextMeshProUGUI>();
+        tmp.text = text;
+        tmp.fontSize = fontSize;
+        tmp.fontStyle = FontStyles.Bold;
+        tmp.color = color;
+        tmp.alignment = TextAlignmentOptions.Center;
+        tmp.characterSpacing = 4f;
+        if (font != null) tmp.font = font;
+
+        LayoutElement le = obj.GetComponent<LayoutElement>();
+        le.preferredHeight = height;
+        le.flexibleWidth = 1f;
+    }
+
+    private static Button CreatePauseButton(Transform parent, string name, string label, Color bgColor, Sprite sprite, TMP_FontAsset font)
+    {
+        GameObject btnObj = new GameObject(name, typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Outline), typeof(Button), typeof(LayoutElement));
+        btnObj.transform.SetParent(parent, false);
+
+        Image img = btnObj.GetComponent<Image>();
+        img.color = bgColor;
+        if (sprite != null)
+        {
+            img.sprite = sprite;
+            img.type = Image.Type.Sliced;
+        }
+
+        Outline outline = btnObj.GetComponent<Outline>();
+        outline.effectColor = new Color(0f, 0.898f, 1f, 0.5f);
+        outline.effectDistance = new Vector2(1.5f, -1.5f);
+
+        LayoutElement le = btnObj.GetComponent<LayoutElement>();
+        le.preferredWidth = 280f;
+        le.preferredHeight = 50f;
+
+        Button btn = btnObj.GetComponent<Button>();
+        btn.targetGraphic = img;
+
+        ColorBlock colors = btn.colors;
+        colors.normalColor = Color.white;
+        colors.highlightedColor = new Color(0.85f, 1.3f, 1.4f, 1f);
+        colors.pressedColor = new Color(0.65f, 0.9f, 0.95f, 1f);
+        btn.colors = colors;
+
+        GameObject textObj = new GameObject("Text (TMP)", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
+        textObj.transform.SetParent(btnObj.transform, false);
+
+        RectTransform textRect = textObj.GetComponent<RectTransform>();
+        textRect.anchorMin = Vector2.zero;
+        textRect.anchorMax = Vector2.one;
+        textRect.offsetMin = Vector2.zero;
+        textRect.offsetMax = Vector2.zero;
+
+        TextMeshProUGUI tmp = textObj.GetComponent<TextMeshProUGUI>();
+        tmp.text = label;
+        tmp.fontSize = 20f;
+        tmp.fontStyle = FontStyles.Bold;
+        tmp.color = Color.white;
+        tmp.alignment = TextAlignmentOptions.Center;
+        tmp.characterSpacing = 3f;
+        if (font != null) tmp.font = font;
+
+        return btn;
     }
 }
 

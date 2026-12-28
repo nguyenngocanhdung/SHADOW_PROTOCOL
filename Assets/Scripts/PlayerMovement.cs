@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -10,28 +11,73 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 movement;
     private Vector2 lastMoveDirection = Vector2.down;
     private string currentAnimation;
-   
+
+    // Theo dõi phím bấm sau cùng để đảo hướng (A<->D, W<->S) luôn ăn ngay, không bị khựng về 0
+    private int lastHorizontalDir;
+    private int lastVerticalDir;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+
+        if (rb != null)
+        {
+            rb.interpolation = RigidbodyInterpolation2D.Interpolate;
+        }
     }
+
+    private void OnEnable()
+    {
+        lastHorizontalDir = 0;
+        lastVerticalDir = 0;
+        currentAnimation = null;
+    }
+
     private void Update()
     {
-        float moveX = Input.GetAxisRaw("Horizontal");
-        float moveY = Input.GetAxisRaw("Vertical");
+        movement = ReadMoveInput();
+        if (movement.sqrMagnitude > 1f)
+        {
+            movement.Normalize();
+        }
 
-        movement = new Vector2(moveX, moveY);
-        movement = movement.normalized;
         if (movement != Vector2.zero)
         {
             lastMoveDirection = movement;
         }
+
         UpdateAnimation();
     }
+
     private void FixedUpdate()
     {
+        if (rb == null) return;
         rb.linearVelocity = movement * moveSpeed;
+    }
+
+    private Vector2 ReadMoveInput()
+    {
+        Keyboard kb = Keyboard.current;
+        if (kb == null)
+        {
+            return new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
+        }
+
+        bool left = kb.aKey.isPressed || kb.leftArrowKey.isPressed;
+        bool right = kb.dKey.isPressed || kb.rightArrowKey.isPressed;
+        bool down = kb.sKey.isPressed || kb.downArrowKey.isPressed;
+        bool up = kb.wKey.isPressed || kb.upArrowKey.isPressed;
+
+        if (kb.aKey.wasPressedThisFrame || kb.leftArrowKey.wasPressedThisFrame) lastHorizontalDir = -1;
+        if (kb.dKey.wasPressedThisFrame || kb.rightArrowKey.wasPressedThisFrame) lastHorizontalDir = 1;
+        if (kb.sKey.wasPressedThisFrame || kb.downArrowKey.wasPressedThisFrame) lastVerticalDir = -1;
+        if (kb.wKey.wasPressedThisFrame || kb.upArrowKey.wasPressedThisFrame) lastVerticalDir = 1;
+
+        float x = (left && right) ? lastHorizontalDir : (right ? 1f : (left ? -1f : 0f));
+        float y = (down && up) ? lastVerticalDir : (up ? 1f : (down ? -1f : 0f));
+
+        return new Vector2(x, y);
     }
 
     /// <summary>
@@ -42,6 +88,8 @@ public class PlayerMovement : MonoBehaviour
     public void StopMovement()
     {
         movement = Vector2.zero;
+        lastHorizontalDir = 0;
+        lastVerticalDir = 0;
 
         if (rb != null)
         {

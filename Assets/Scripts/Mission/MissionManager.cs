@@ -134,7 +134,15 @@ public class MissionManager : MonoBehaviour
             Debug.LogWarning("VictoryPanel is not assigned on MissionManager!");
         }
 
+        AudioManager.Instance?.PlayVictory();
         OnMissionCompleted?.Invoke();
+    }
+
+    public void LoadMainMenu()
+    {
+        MainMenuController.OpenLevelSelectorOnLoad = false;
+        string targetScene = string.IsNullOrEmpty(levelSelectorSceneName) ? "MainMenu" : levelSelectorSceneName;
+        LoadSceneSafe(targetScene, "Main Menu");
     }
 
     public void LoadLevelSelector()

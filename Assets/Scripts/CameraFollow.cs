@@ -10,11 +10,16 @@ public class CameraFollow : MonoBehaviour
     {
         if (target == null)
         {
-            PlayerMovement player = FindFirstObjectByType<PlayerMovement>();
+            PlayerMovement player = FindAnyObjectByType<PlayerMovement>();
             if (player != null)
             {
                 target = player.transform;
             }
+        }
+
+        if (target != null)
+        {
+            transform.position = target.position + offset;
         }
     }
 
@@ -23,6 +28,7 @@ public class CameraFollow : MonoBehaviour
         if (target == null) return;
 
         Vector3 desiredPosition = target.position + offset;
-        transform.position = Vector3.Lerp(transform.position, desiredPosition, smoothSpeed * Time.deltaTime);
+        float t = 1f - Mathf.Exp(-smoothSpeed * Time.deltaTime);
+        transform.position = Vector3.Lerp(transform.position, desiredPosition, t);
     }
 }

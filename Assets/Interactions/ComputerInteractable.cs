@@ -54,5 +54,7 @@ public class ComputerInteractable : MonoBehaviour, IInteractable
         {
             spriteRenderer.color = extractedColor;
         }
+
+        AudioManager.Instance?.PlayInteract();
     }
 }

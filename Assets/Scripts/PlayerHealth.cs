@@ -62,6 +62,7 @@ public class PlayerHealth : MonoBehaviour, IDamageable
         {
             gameOverUI.ShowGameOver();
         }
+        AudioManager.Instance?.PlayGameOver();
         Debug.Log("KAI has died!");
     }
 

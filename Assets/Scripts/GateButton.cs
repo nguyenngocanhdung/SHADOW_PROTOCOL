@@ -77,6 +77,7 @@ public class GateButton : MonoBehaviour, IInteractable
             {
                 spriteRenderer.color = activatedColor;
             }
+            AudioManager.Instance?.PlayInteract();
             Debug.Log($"[GateButton] {gameObject.name} activated!");
         }
     }

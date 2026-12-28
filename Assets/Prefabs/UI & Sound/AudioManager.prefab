@@ -47,12 +47,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sfxSource: {fileID: 4539261247459394623}
-  alarmSource: {fileID: 4539261247459394623}
+  alarmSource: {fileID: 146827837206821453}
   footstepClip: {fileID: 0}
-  interactClip: {fileID: 0}
+  interactClip: {fileID: 8300000, guid: 78ab925bf4d765a429ce789657a4e3e4, type: 3}
   alarmClip: {fileID: 0}
   victoryClip: {fileID: 0}
-  gameOverClip: {fileID: 0}
+  gameOverClip: {fileID: 8300000, guid: c28bbec92e5f0de448e448cd155ca954, type: 3}
 --- !u!82 &4539261247459394623
 AudioSource:
   m_ObjectHideFlags: 0

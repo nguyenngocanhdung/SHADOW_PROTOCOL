@@ -29,6 +29,11 @@ public class InteractionController : MonoBehaviour
 
     private void Awake()
     {
+        if (interactionPrompt == null)
+        {
+            interactionPrompt = FindInteractionPromptInScene();
+        }
+
         if (interactionPrompt != null)
         {
             promptLabel = interactionPrompt.GetComponentInChildren<TMP_Text>(true);
@@ -38,6 +43,23 @@ public class InteractionController : MonoBehaviour
         {
             terminalUI = FindFirstObjectByType<TerminalUI>(FindObjectsInactive.Include);
         }
+    }
+
+    private static GameObject FindInteractionPromptInScene()
+    {
+        Canvas[] canvases = FindObjectsByType<Canvas>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+        for (int i = 0; i < canvases.Length; i++)
+        {
+            Transform[] children = canvases[i].GetComponentsInChildren<Transform>(true);
+            for (int j = 0; j < children.Length; j++)
+            {
+                if (children[j].name == "InteractionPrompt")
+                {
+                    return children[j].gameObject;
+                }
+            }
+        }
+        return null;
     }
 
     private void Update()

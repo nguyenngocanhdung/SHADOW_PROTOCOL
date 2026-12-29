@@ -14,6 +14,8 @@ GameObject:
   - component: {fileID: 2288583284013477831}
   - component: {fileID: 6420369917966722637}
   - component: {fileID: 8482617465262091715}
+  - component: {fileID: 1209366885557213481}
+  - component: {fileID: 1546242966919062176}
   m_Layer: 8
   m_Name: Player
   m_TagString: Untagged
@@ -204,3 +206,40 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   moveSpeed: 3.5
+--- !u!114 &1209366885557213481
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071185921904870402}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b47f940a2bef3da408fe2a348a66a660, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  maxHealth: 100
+  gameOverUI: {fileID: 0}
+--- !u!114 &1546242966919062176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071185921904870402}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b82f033a80c1ed479be222996f91313, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractionController
+  interactionRange: 1.5
+  interactableLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  interactionPrompt: {fileID: 0}
+  extractDataKey: 101
+  openGateKey: 113
+  extractPromptText: PRESS [E] TO EXTRACT DATA
+  openGatePromptText: PRESS [Q] TO OPEN GATE
+  bothPromptText: '[E] EXTRACT DATA  |  [Q] OPEN GATE'
+  terminalUI: {fileID: 0}

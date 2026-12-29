@@ -4250,16 +4250,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1209366885557213481, guid: 8a1f7ee8eead7c84baa01fc9d46566e4, type: 3}
+      propertyPath: gameOverUI
+      value: 
+      objectReference: {fileID: 7300000031}
+    - target: {fileID: 1546242966919062176, guid: 8a1f7ee8eead7c84baa01fc9d46566e4, type: 3}
+      propertyPath: interactionPrompt
+      value: 
+      objectReference: {fileID: 7300000005}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1071185921904870402, guid: 8a1f7ee8eead7c84baa01fc9d46566e4, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 7300000104}
-    - targetCorrespondingSourceObject: {fileID: 1071185921904870402, guid: 8a1f7ee8eead7c84baa01fc9d46566e4, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 7300000105}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8a1f7ee8eead7c84baa01fc9d46566e4, type: 3}
 --- !u!114 &1407003759 stripped
 MonoBehaviour:
@@ -10629,11 +10631,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a667d783647141241a288f9968a250e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
---- !u!114 &7300000104
+--- !u!114 &7300000104 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 1209366885557213481, guid: 8a1f7ee8eead7c84baa01fc9d46566e4, type: 3}
+  m_PrefabInstance: {fileID: 1368901027}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7300000101}
   m_Enabled: 1
@@ -10641,31 +10642,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b47f940a2bef3da408fe2a348a66a660, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
-  maxHealth: 100
-  gameOverUI: {fileID: 7300000031}
---- !u!114 &7300000105
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7300000101}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1b82f033a80c1ed479be222996f91313, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InteractionController
-  interactionRange: 1.5
-  interactableLayer:
-    serializedVersion: 2
-    m_Bits: 8
-  interactionPrompt: {fileID: 7300000005}
-  extractDataKey: 101
-  openGateKey: 113
-  extractPromptText: PRESS [E] TO EXTRACT DATA
-  openGatePromptText: PRESS [Q] TO OPEN GATE
-  bothPromptText: '[E] EXTRACT DATA  |  [Q] OPEN GATE'
-  terminalUI: {fileID: 0}
 --- !u!114 &7300000106
 MonoBehaviour:
   m_ObjectHideFlags: 0

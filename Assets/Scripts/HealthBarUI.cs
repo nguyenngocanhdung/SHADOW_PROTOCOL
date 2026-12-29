@@ -6,9 +6,22 @@ public class HealthBarUI : MonoBehaviour
     [SerializeField] private PlayerHealth playerHealth;
     [SerializeField] private RectTransform healthBarFill;
 
+    private void Awake()
+    {
+        if (playerHealth == null)
+        {
+            playerHealth = FindFirstObjectByType<PlayerHealth>();
+        }
+    }
+
     private void Update()
     {
-        if (playerHealth == null || healthBarFill == null)
+        if (playerHealth == null)
+        {
+            playerHealth = FindFirstObjectByType<PlayerHealth>();
+        }
+
+        if (playerHealth == null || healthBarFill == null || playerHealth.MaxHealth <= 0)
         {
             return;
         }

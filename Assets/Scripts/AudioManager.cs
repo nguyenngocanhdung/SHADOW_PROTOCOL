@@ -1,4 +1,6 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class AudioManager : MonoBehaviour
 {
@@ -16,6 +18,7 @@ public class AudioManager : MonoBehaviour
     public AudioClip gameOverClip;
     public AudioClip guardShootClip;
     public AudioClip guardLaserClip;
+    public AudioClip uiClickClip;
 
     private void Awake()
     {
@@ -28,6 +31,59 @@ public class AudioManager : MonoBehaviour
         {
             Destroy(gameObject);
         }
+    }
+
+    private void OnEnable()
+    {
+        if (Instance == this)
+        {
+            SceneManager.sceneLoaded += HandleSceneLoaded;
+        }
+    }
+
+    private void OnDisable()
+    {
+        SceneManager.sceneLoaded -= HandleSceneLoaded;
+    }
+
+    private void Start()
+    {
+        if (Instance == this)
+        {
+            BindAllUIButtonsInScene();
+        }
+    }
+
+    private void HandleSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        BindAllUIButtonsInScene();
+    }
+
+    /// <summary>
+    /// Tự động gắn tiếng click cho toàn bộ nút UI có sẵn trong scene (MainMenu, Victory, GameOver, Terminal...).
+    /// Dùng chung cơ chế chống gắn trùng với các nút tạo runtime (Pause, Level Selector, 3 nút Mobile Panda Paw).
+    /// </summary>
+    public void BindAllUIButtonsInScene()
+    {
+        Button[] buttons = FindObjectsByType<Button>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+        for (int i = 0; i < buttons.Length; i++)
+        {
+            AttachClickSound(buttons[i]);
+        }
+    }
+
+    /// <summary>Gắn tiếng Click cho một Button UI bất kỳ (đảm bảo mỗi nút chỉ gắn đúng 1 lần).</summary>
+    public static void AttachClickSound(Button button)
+    {
+        if (button == null) return;
+
+        button.onClick.RemoveListener(PlayUIClickStatic);
+        button.onClick.AddListener(PlayUIClickStatic);
+    }
+
+    private static void PlayUIClickStatic()
+    {
+        Instance?.PlayUIClick();
     }
 
     public void PlaySFX(AudioClip clip)
@@ -69,6 +125,11 @@ public class AudioManager : MonoBehaviour
     public void PlayGuardLaser()
     {
         PlaySFX(guardLaserClip);
+    }
+
+    public void PlayUIClick()
+    {
+        PlaySFX(uiClickClip);
     }
 
     public void SetAlarmSound(bool isAlarmActive)

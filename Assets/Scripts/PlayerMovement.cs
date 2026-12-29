@@ -38,7 +38,10 @@ public class PlayerMovement : MonoBehaviour
     {
         if (Time.timeScale == 0f) return;
 
-        movement = ReadMoveInput();
+        movement = PlatformInput.IsMobile
+            ? MobileControlsUI.JoystickInput
+            : ReadMoveInput();
+
         if (movement.sqrMagnitude > 1f)
         {
             movement.Normalize();

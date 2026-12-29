@@ -38,14 +38,19 @@ public class MissionManager : MonoBehaviour
     [SerializeField] private string nextSceneName;
 
     [Header("Pause Menu")]
-    [Tooltip("Bật cho phép bấm ESC để mở menu Tạm dừng (hoặc đóng Terminal nếu đang mở).")]
+    [Tooltip("Bật cho phép bấm ESC hoặc chạm nút Pause để mở menu Tạm dừng.")]
     [SerializeField] private bool enablePauseMenu = true;
+    [Tooltip("Bật: tự hiển thị nút Pause ở góc trên phải màn hình (hỗ trợ cả click chuột lẫn chạm cảm ứng Android).")]
+    [SerializeField] private bool showOnScreenPauseButton = true;
     [SerializeField] private GameObject pausePanel;
+    [SerializeField] private Button pauseButton;
 
     private int extractedCount;
     private int totalComputers = 1;
     private Coroutine notificationCoroutine;
     private bool isPaused;
+    private PlayerHealth cachedPlayerHealth;
+    private TerminalUI cachedTerminalUI;
 
     public int ExtractedCount => extractedCount;
     public int TotalComputers => totalComputers;
@@ -85,29 +90,68 @@ public class MissionManager : MonoBehaviour
         UpdateObjectiveUI();
     }
 
+    private void Start()
+    {
+        cachedPlayerHealth = FindFirstObjectByType<PlayerHealth>();
+        cachedTerminalUI = FindFirstObjectByType<TerminalUI>(FindObjectsInactive.Include);
+
+        if (enablePauseMenu && showOnScreenPauseButton)
+        {
+            EnsurePauseButton();
+        }
+
+        MobileControlsUI.EnsureInstance();
+    }
+
     private void Update()
     {
-        if (!enablePauseMenu || !Input.GetKeyDown(KeyCode.Escape))
+        if (!enablePauseMenu)
         {
             return;
         }
 
+        UpdatePauseButtonVisibility();
+
+        // Trên Mobile tắt phím ESC (chỉ dùng nút Pause cảm ứng trên màn hình)
+        if (PlatformInput.IsMobile || !Input.GetKeyDown(KeyCode.Escape))
+        {
+            return;
+        }
+
+        HandlePauseInput();
+    }
+
+    /// <summary>Gọi khi bấm phím ESC (PC / nút Back Android) hoặc chạm nút Pause trên màn hình.</summary>
+    public void TogglePause()
+    {
+        if (!enablePauseMenu) return;
+        HandlePauseInput();
+    }
+
+    private void HandlePauseInput()
+    {
         if (missionCompleted)
         {
             return;
         }
 
-        PlayerHealth playerHealth = FindFirstObjectByType<PlayerHealth>();
-        if (playerHealth != null && playerHealth.IsDead)
+        if (cachedPlayerHealth == null)
+        {
+            cachedPlayerHealth = FindFirstObjectByType<PlayerHealth>();
+        }
+        if (cachedPlayerHealth != null && cachedPlayerHealth.IsDead)
         {
             return;
         }
 
-        // Nếu đang mở Terminal thì bấm ESC để đóng Terminal trước
-        TerminalUI terminalUI = FindFirstObjectByType<TerminalUI>(FindObjectsInactive.Include);
-        if (!isPaused && terminalUI != null && terminalUI.IsOpen)
+        // Nếu đang mở Terminal thì bấm ESC sẽ đóng Terminal trước
+        if (cachedTerminalUI == null)
         {
-            terminalUI.CloseTerminal();
+            cachedTerminalUI = FindFirstObjectByType<TerminalUI>(FindObjectsInactive.Include);
+        }
+        if (!isPaused && cachedTerminalUI != null && cachedTerminalUI.IsOpen)
+        {
+            cachedTerminalUI.CloseTerminal();
             return;
         }
 
@@ -118,6 +162,20 @@ public class MissionManager : MonoBehaviour
         else
         {
             PauseGame();
+        }
+    }
+
+    private void UpdatePauseButtonVisibility()
+    {
+        if (pauseButton == null) return;
+
+        bool isDead = cachedPlayerHealth != null && cachedPlayerHealth.IsDead;
+        bool isTerminalOpen = cachedTerminalUI != null && cachedTerminalUI.IsOpen;
+        bool shouldShow = showOnScreenPauseButton && !missionCompleted && !isDead && !isPaused && !isTerminalOpen;
+
+        if (pauseButton.gameObject.activeSelf != shouldShow)
+        {
+            pauseButton.gameObject.SetActive(shouldShow);
         }
     }
 
@@ -499,10 +557,83 @@ public class MissionManager : MonoBehaviour
         Button menuBtn = CreatePauseButton(card.transform, "Button_PauseMainMenu", "MAIN MENU", new Color(0.24f, 0.12f, 0.15f, 0.98f), buttonSprite, font);
         menuBtn.onClick.AddListener(LoadMainMenu);
 
-        CreatePauseLabel(card.transform, "PauseHint", "PRESS [ESC] TO RESUME", 13f, new Color(0.58f, 0.64f, 0.72f, 0.9f), 20f, font);
+        string pauseHint = PlatformInput.IsMobile ? "TAP RESUME TO CONTINUE" : "PRESS [ESC] TO RESUME";
+        CreatePauseLabel(card.transform, "PauseHint", pauseHint, 13f, new Color(0.58f, 0.64f, 0.72f, 0.9f), 20f, font);
 
         overlay.SetActive(false);
         pausePanel = overlay;
+    }
+
+    private void EnsurePauseButton()
+    {
+        if (pauseButton != null)
+        {
+            pauseButton.onClick.RemoveListener(TogglePause);
+            pauseButton.onClick.AddListener(TogglePause);
+            AudioManager.AttachClickSound(pauseButton);
+            return;
+        }
+
+        Canvas canvas = FindSceneCanvas();
+        if (canvas == null) return;
+
+        Sprite buttonSprite = canvas.GetComponentInChildren<Button>(true)?.GetComponent<Image>()?.sprite;
+
+        GameObject btnObj = new GameObject("Button_HUD_Pause", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Outline), typeof(Button));
+        btnObj.transform.SetParent(canvas.transform, false);
+
+        RectTransform rect = btnObj.GetComponent<RectTransform>();
+        rect.anchorMin = new Vector2(1f, 1f);
+        rect.anchorMax = new Vector2(1f, 1f);
+        rect.pivot = new Vector2(1f, 1f);
+        rect.anchoredPosition = new Vector2(-26f, -26f);
+        rect.sizeDelta = new Vector2(68f, 68f);
+
+        Image bg = btnObj.GetComponent<Image>();
+        bg.color = new Color(0.039f, 0.067f, 0.118f, 0.9f);
+        if (buttonSprite != null)
+        {
+            bg.sprite = buttonSprite;
+            bg.type = Image.Type.Sliced;
+        }
+
+        Outline outline = btnObj.GetComponent<Outline>();
+        outline.effectColor = new Color(0f, 0.898f, 1f, 0.7f);
+        outline.effectDistance = new Vector2(1.5f, -1.5f);
+
+        // Vẽ biểu tượng Pause (2 thanh dọc || sắc nét ở mọi độ phân giải)
+        CreatePauseIconBar(btnObj.transform, "Bar_Left", -10f);
+        CreatePauseIconBar(btnObj.transform, "Bar_Right", 10f);
+
+        Button btn = btnObj.GetComponent<Button>();
+        btn.targetGraphic = bg;
+
+        ColorBlock colors = btn.colors;
+        colors.normalColor = Color.white;
+        colors.highlightedColor = new Color(0.85f, 1.3f, 1.4f, 1f);
+        colors.pressedColor = new Color(0.65f, 0.9f, 0.95f, 1f);
+        btn.colors = colors;
+        btn.onClick.AddListener(TogglePause);
+        AudioManager.AttachClickSound(btn);
+
+        pauseButton = btn;
+    }
+
+    private static void CreatePauseIconBar(Transform parent, string name, float offsetX)
+    {
+        GameObject bar = new GameObject(name, typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+        bar.transform.SetParent(parent, false);
+
+        RectTransform rect = bar.GetComponent<RectTransform>();
+        rect.anchorMin = new Vector2(0.5f, 0.5f);
+        rect.anchorMax = new Vector2(0.5f, 0.5f);
+        rect.pivot = new Vector2(0.5f, 0.5f);
+        rect.anchoredPosition = new Vector2(offsetX, 0f);
+        rect.sizeDelta = new Vector2(9f, 30f);
+
+        Image img = bar.GetComponent<Image>();
+        img.color = new Color(0.945f, 0.961f, 0.976f, 1f);
+        img.raycastTarget = false;
     }
 
     private static void CreatePauseLabel(Transform parent, string name, string text, float fontSize, Color color, float height, TMP_FontAsset font)
@@ -542,8 +673,8 @@ public class MissionManager : MonoBehaviour
         outline.effectDistance = new Vector2(1.5f, -1.5f);
 
         LayoutElement le = btnObj.GetComponent<LayoutElement>();
-        le.preferredWidth = 280f;
-        le.preferredHeight = 50f;
+        le.preferredWidth = 300f;
+        le.preferredHeight = 56f;
 
         Button btn = btnObj.GetComponent<Button>();
         btn.targetGraphic = img;
@@ -572,6 +703,7 @@ public class MissionManager : MonoBehaviour
         tmp.characterSpacing = 3f;
         if (font != null) tmp.font = font;
 
+        AudioManager.AttachClickSound(btn);
         return btn;
     }
 }

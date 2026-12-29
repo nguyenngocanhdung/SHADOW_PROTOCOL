@@ -17,15 +17,24 @@ public class InteractionController : MonoBehaviour
 
     [Header("Prompt Text")]
     [SerializeField] private string extractPromptText = "PRESS [E] TO EXTRACT DATA";
+    [SerializeField] private string disableCameraPromptText = "PRESS [E] TO DISABLE CAMERA";
     [SerializeField] private string openGatePromptText = "PRESS [Q] TO OPEN GATE";
     [SerializeField] private string bothPromptText = "[E] EXTRACT DATA  |  [Q] OPEN GATE";
+    [SerializeField] private string cameraAndGatePromptText = "[E] DISABLE CAMERA  |  [Q] OPEN GATE";
 
     [Header("UI Reference")]
     [SerializeField] private TerminalUI terminalUI;
 
     private IInteractable currentDataTarget;
+    private bool currentTargetIsCamera;
+    private ComputerInteractable currentComputerTarget;
+    private SecurityCamera currentCameraTarget;
     private GateButton currentGateButton;
     private TMP_Text promptLabel;
+
+    public bool CanInteractComputer => currentComputerTarget != null && !currentComputerTarget.IsExtracted;
+    public bool CanInteractGate => currentGateButton != null && !currentGateButton.IsActivated;
+    public bool CanInteractCamera => currentCameraTarget != null && !currentCameraTarget.IsDisabled;
 
     private void Awake()
     {
@@ -64,7 +73,7 @@ public class InteractionController : MonoBehaviour
 
     private void Update()
     {
-        // Nếu Terminal đang mở thì vẫn cho phép bấm E để Extract Data (kể cả khi game đang dừng Time.timeScale = 0)
+        // Nếu Terminal đang mở thì trên PC vẫn cho phép bấm E để Extract Data (kể cả khi game đang dừng Time.timeScale = 0)
         if (terminalUI != null && terminalUI.IsOpen)
         {
             if (interactionPrompt != null)
@@ -72,9 +81,12 @@ public class InteractionController : MonoBehaviour
                 interactionPrompt.SetActive(false);
             }
 
-            if (Input.GetKeyDown(extractDataKey))
+            if (PlatformInput.IsDesktop && Input.GetKeyDown(extractDataKey))
             {
-                terminalUI.ExtractData();
+                if (!terminalUI.IsExtracting || terminalUI.IsShowingConfirmation)
+                {
+                    terminalUI.ExtractData();
+                }
             }
             return;
         }
@@ -83,14 +95,18 @@ public class InteractionController : MonoBehaviour
 
         DetectTargets();
 
-        if (currentDataTarget != null && Input.GetKeyDown(extractDataKey))
+        // Trên Mobile chỉ dùng 3 nút cảm ứng Panda Paw, tắt phím bàn phím E/Q
+        if (PlatformInput.IsDesktop)
         {
-            currentDataTarget.Interact();
-        }
+            if (currentDataTarget != null && Input.GetKeyDown(extractDataKey))
+            {
+                currentDataTarget.Interact();
+            }
 
-        if (currentGateButton != null && !currentGateButton.IsActivated && Input.GetKeyDown(openGateKey))
-        {
-            currentGateButton.Interact();
+            if (currentGateButton != null && !currentGateButton.IsActivated && Input.GetKeyDown(openGateKey))
+            {
+                currentGateButton.Interact();
+            }
         }
     }
 
@@ -103,7 +119,14 @@ public class InteractionController : MonoBehaviour
         );
 
         IInteractable closestData = null;
+        bool closestIsCamera = false;
         float closestDataDistSqr = float.PositiveInfinity;
+
+        ComputerInteractable closestComputer = null;
+        float closestComputerDistSqr = float.PositiveInfinity;
+
+        SecurityCamera closestCamera = null;
+        float closestCameraDistSqr = float.PositiveInfinity;
 
         GateButton closestButton = null;
         float closestButtonDistSqr = float.PositiveInfinity;
@@ -128,13 +151,42 @@ public class InteractionController : MonoBehaviour
                 continue;
             }
 
+            SecurityCamera securityCamera = hit.GetComponent<SecurityCamera>();
+            if (securityCamera != null)
+            {
+                if (!securityCamera.IsDisabled)
+                {
+                    if (distSqr < closestCameraDistSqr)
+                    {
+                        closestCamera = securityCamera;
+                        closestCameraDistSqr = distSqr;
+                    }
+                    if (distSqr < closestDataDistSqr)
+                    {
+                        closestData = securityCamera;
+                        closestIsCamera = true;
+                        closestDataDistSqr = distSqr;
+                    }
+                }
+                continue;
+            }
+
             ComputerInteractable computer = hit.GetComponent<ComputerInteractable>();
             if (computer != null)
             {
-                if (!computer.IsExtracted && distSqr < closestDataDistSqr)
+                if (!computer.IsExtracted)
                 {
-                    closestData = computer;
-                    closestDataDistSqr = distSqr;
+                    if (distSqr < closestComputerDistSqr)
+                    {
+                        closestComputer = computer;
+                        closestComputerDistSqr = distSqr;
+                    }
+                    if (distSqr < closestDataDistSqr)
+                    {
+                        closestData = computer;
+                        closestIsCamera = false;
+                        closestDataDistSqr = distSqr;
+                    }
                 }
                 continue;
             }
@@ -143,11 +195,15 @@ public class InteractionController : MonoBehaviour
             if (interactable != null && distSqr < closestDataDistSqr)
             {
                 closestData = interactable;
+                closestIsCamera = false;
                 closestDataDistSqr = distSqr;
             }
         }
 
         currentDataTarget = closestData;
+        currentTargetIsCamera = closestIsCamera;
+        currentComputerTarget = closestComputer;
+        currentCameraTarget = closestCamera;
         currentGateButton = closestButton;
 
         UpdatePrompt();
@@ -156,6 +212,13 @@ public class InteractionController : MonoBehaviour
     private void UpdatePrompt()
     {
         if (interactionPrompt == null) return;
+
+        // Trên Mobile đã có 3 nút tương tác Panda Paw hiện theo đúng loại object -> ẩn dòng chữ "PRESS [E]/[Q]"
+        if (PlatformInput.IsMobile)
+        {
+            interactionPrompt.SetActive(false);
+            return;
+        }
 
         bool showData = currentDataTarget != null;
         bool showGate = currentGateButton != null && !currentGateButton.IsActivated;
@@ -166,11 +229,11 @@ public class InteractionController : MonoBehaviour
 
         if (showData && showGate)
         {
-            promptLabel.text = bothPromptText;
+            promptLabel.text = currentTargetIsCamera ? cameraAndGatePromptText : bothPromptText;
         }
         else if (showData)
         {
-            promptLabel.text = extractPromptText;
+            promptLabel.text = currentTargetIsCamera ? disableCameraPromptText : extractPromptText;
         }
         else if (showGate)
         {
@@ -178,9 +241,32 @@ public class InteractionController : MonoBehaviour
         }
     }
 
+    public bool TryInteractComputer()
+    {
+        if (Time.timeScale == 0f || !CanInteractComputer) return false;
+        currentComputerTarget.Interact();
+        return true;
+    }
+
+    public bool TryInteractGate()
+    {
+        if (Time.timeScale == 0f || !CanInteractGate) return false;
+        currentGateButton.Interact();
+        return true;
+    }
+
+    public bool TryInteractCamera()
+    {
+        if (Time.timeScale == 0f || !CanInteractCamera) return false;
+        currentCameraTarget.Interact();
+        return true;
+    }
+
     public void DisableInteraction()
     {
         currentDataTarget = null;
+        currentComputerTarget = null;
+        currentCameraTarget = null;
         currentGateButton = null;
 
         if (interactionPrompt != null)

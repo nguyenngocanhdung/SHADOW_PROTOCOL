@@ -62,8 +62,8 @@ public class MainMenuController : MonoBehaviour
 
     private void Update()
     {
-        // Cho phép bấm Esc để quay lại Main Menu khi đang ở Level Selector
-        if (levelSelectorPanel != null && levelSelectorPanel.activeSelf && Input.GetKeyDown(KeyCode.Escape))
+        // Chỉ cho phép bấm Esc quay lại Main Menu trên PC (tắt Esc trên Mobile)
+        if (PlatformInput.IsDesktop && levelSelectorPanel != null && levelSelectorPanel.activeSelf && Input.GetKeyDown(KeyCode.Escape))
         {
             ShowMainMenu();
         }
@@ -394,7 +394,8 @@ public class MainMenuController : MonoBehaviour
         );
         backBtn.onClick.AddListener(ShowMainMenu);
 
-        TMP_Text hint = CreateLabel(panel.transform, "LevelSelectHint", "PRESS [ESC] TO RETURN", 13f, FontStyles.Normal, new Color(0.58f, 0.64f, 0.72f, 0.85f), 20f, font);
+        string hintText = PlatformInput.IsMobile ? "TAP BACK TO RETURN" : "PRESS [ESC] TO RETURN";
+        TMP_Text hint = CreateLabel(panel.transform, "LevelSelectHint", hintText, 13f, FontStyles.Normal, new Color(0.58f, 0.64f, 0.72f, 0.85f), 20f, font);
         hint.characterSpacing = 4f;
 
         panel.SetActive(false);
@@ -545,6 +546,7 @@ public class MainMenuController : MonoBehaviour
         tmp.characterSpacing = 3f;
         if (font != null) tmp.font = font;
 
+        AudioManager.AttachClickSound(btn);
         return btn;
     }
 }

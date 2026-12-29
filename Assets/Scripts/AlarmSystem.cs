@@ -267,9 +267,10 @@ public class AlarmSystem : MonoBehaviour
         if (canvas == null) return;
 
         TMP_FontAsset font = canvas.GetComponentInChildren<TMP_Text>(true)?.font;
+        Transform safeParent = SafeAreaFitter.GetOrCreateSafeAreaRoot(canvas);
 
         GameObject banner = new GameObject("AlarmBanner", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Outline), typeof(CanvasGroup));
-        banner.transform.SetParent(canvas.transform, false);
+        banner.transform.SetParent(safeParent != null ? safeParent : canvas.transform, false);
 
         RectTransform rect = banner.GetComponent<RectTransform>();
         rect.anchorMin = new Vector2(0.5f, 1f);

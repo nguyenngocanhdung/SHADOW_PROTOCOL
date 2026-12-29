@@ -66,7 +66,7 @@ public class PlayerMovement : MonoBehaviour
         Keyboard kb = Keyboard.current;
         if (kb == null)
         {
-            return new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
+            return Vector2.zero;
         }
 
         bool left = kb.aKey.isPressed || kb.leftArrowKey.isPressed;
@@ -108,34 +108,26 @@ public class PlayerMovement : MonoBehaviour
     }
     private string GetDirectionName(Vector2 direction)
     {
-        int x = Mathf.RoundToInt(direction.x);
-        int y = Mathf.RoundToInt(direction.y);
-
-        if (x == 0 && y < 0)
+        if (direction.sqrMagnitude < 0.0001f)
             return "South";
 
-        if (x == 0 && y > 0)
-            return "North";
+        // Chia đều 8 cung 45° bằng Atan2 -> kể cả khi kéo Joystick nhẹ (< 50%) trên Android nhân vật vẫn quay đúng hướng
+        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+        if (angle < 0f) angle += 360f;
 
-        if (x > 0 && y == 0)
-            return "East";
-
-        if (x < 0 && y == 0)
-            return "West";
-
-        if (x > 0 && y > 0)
-            return "NorthEast";
-
-        if (x < 0 && y > 0)
-            return "NorthWest";
-
-        if (x > 0 && y < 0)
-            return "SouthEast";
-
-        if (x < 0 && y < 0)
-            return "SouthWest";
-
-        return "South";
+        int octant = Mathf.RoundToInt(angle / 45f) % 8;
+        switch (octant)
+        {
+            case 0: return "East";
+            case 1: return "NorthEast";
+            case 2: return "North";
+            case 3: return "NorthWest";
+            case 4: return "West";
+            case 5: return "SouthWest";
+            case 6: return "South";
+            case 7: return "SouthEast";
+            default: return "South";
+        }
     }
     private void UpdateAnimation()
     {

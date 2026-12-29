@@ -501,6 +501,7 @@ public class TerminalUI : MonoBehaviour
 
         extractCardOutlineTarget = card.GetComponent<Image>();
         extractCardOutlineTarget.color = new Color(0.035f, 0.062f, 0.11f, 0.98f);
+        extractCardOutlineTarget.raycastTarget = false;
 
         extractCardOutline = card.GetComponent<Outline>();
         extractCardOutline.effectColor = new Color(CyanAccent.r, CyanAccent.g, CyanAccent.b, 0.7f);
@@ -517,6 +518,7 @@ public class TerminalUI : MonoBehaviour
         topBarRect.sizeDelta = new Vector2(0f, 5f);
         extractTopBar = topBar.GetComponent<Image>();
         extractTopBar.color = CyanAccent;
+        extractTopBar.raycastTarget = false;
 
         // Nhãn trạng thái nhỏ kiểu terminal mật vụ
         extractTagText = CreateText(card.transform, "TagText", "// INITIALIZING...", 15f, FontStyles.Bold, CyanAccent, TextAlignmentOptions.Left, font,
@@ -539,7 +541,9 @@ public class TerminalUI : MonoBehaviour
         barBgRect.pivot = new Vector2(0.5f, 0.5f);
         barBgRect.anchoredPosition = new Vector2(0f, -6f);
         barBgRect.sizeDelta = new Vector2(-56f, 28f);
-        barBg.GetComponent<Image>().color = new Color(0.08f, 0.13f, 0.21f, 1f);
+        Image barBgImg = barBg.GetComponent<Image>();
+        barBgImg.color = new Color(0.08f, 0.13f, 0.21f, 1f);
+        barBgImg.raycastTarget = false;
 
         Outline barOutline = barBg.GetComponent<Outline>();
         barOutline.effectColor = new Color(CyanAccent.r, CyanAccent.g, CyanAccent.b, 0.4f);
@@ -564,6 +568,7 @@ public class TerminalUI : MonoBehaviour
         extractBarFillRect.offsetMax = Vector2.zero;
         extractBarFillImage = barFill.GetComponent<Image>();
         extractBarFillImage.color = CyanAccent;
+        extractBarFillImage.raycastTarget = false;
 
         // Dòng chi tiết stream / kết quả xác nhận
         extractDetailText = CreateText(card.transform, "DetailText", "", 16f, FontStyles.Bold, TextMuted, TextAlignmentOptions.Center, font,
@@ -585,9 +590,10 @@ public class TerminalUI : MonoBehaviour
         if (canvas == null) return;
 
         TMP_FontAsset font = FindFont(canvas.transform);
+        Transform safeParent = SafeAreaFitter.GetOrCreateSafeAreaRoot(canvas);
 
         GameObject toast = new GameObject("ExtractedToastPanel", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Outline));
-        toast.transform.SetParent(canvas.transform, false);
+        toast.transform.SetParent(safeParent != null ? safeParent : canvas.transform, false);
 
         RectTransform rect = toast.GetComponent<RectTransform>();
         rect.anchorMin = new Vector2(0.5f, 1f);
@@ -646,6 +652,7 @@ public class TerminalUI : MonoBehaviour
         tmp.enableAutoSizing = true;
         tmp.fontSizeMin = 11f;
         tmp.fontSizeMax = fontSize;
+        tmp.raycastTarget = false;
         if (font != null) tmp.font = font;
 
         return tmp;

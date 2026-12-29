@@ -100,7 +100,24 @@ public class MissionManager : MonoBehaviour
             EnsurePauseButton();
         }
 
+        ApplySafeAreaToSceneHud();
         MobileControlsUI.EnsureInstance();
+    }
+
+    private void ApplySafeAreaToSceneHud()
+    {
+        Canvas canvas = FindSceneCanvas();
+        if (canvas == null) return;
+
+        Transform safeRoot = SafeAreaFitter.GetOrCreateSafeAreaRoot(canvas);
+        if (safeRoot == null) return;
+
+        // Đưa thanh máu vào SafeAreaContainer để không bị tai thỏ/camera đục lỗ Android che mất
+        Transform healthBar = canvas.transform.Find("HealthBar_Background");
+        if (healthBar != null && healthBar.parent == canvas.transform)
+        {
+            healthBar.SetParent(safeRoot, false);
+        }
     }
 
     private void Update()
@@ -113,7 +130,7 @@ public class MissionManager : MonoBehaviour
         UpdatePauseButtonVisibility();
 
         // Trên Mobile tắt phím ESC (chỉ dùng nút Pause cảm ứng trên màn hình)
-        if (PlatformInput.IsMobile || !Input.GetKeyDown(KeyCode.Escape))
+        if (PlatformInput.IsMobile || !PlatformInput.WasEscapePressedThisFrame())
         {
             return;
         }
@@ -455,8 +472,9 @@ public class MissionManager : MonoBehaviour
             ? objectiveText.font
             : canvas.GetComponentInChildren<TMP_Text>(true)?.font;
 
+        Transform safeParent = SafeAreaFitter.GetOrCreateSafeAreaRoot(canvas);
         GameObject panel = new GameObject("ExitNotificationPanel", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Outline));
-        panel.transform.SetParent(canvas.transform, false);
+        panel.transform.SetParent(safeParent != null ? safeParent : canvas.transform, false);
 
         RectTransform rect = panel.GetComponent<RectTransform>();
         rect.anchorMin = new Vector2(0.5f, 1f);
@@ -578,9 +596,10 @@ public class MissionManager : MonoBehaviour
         if (canvas == null) return;
 
         Sprite buttonSprite = canvas.GetComponentInChildren<Button>(true)?.GetComponent<Image>()?.sprite;
+        Transform safeParent = SafeAreaFitter.GetOrCreateSafeAreaRoot(canvas);
 
         GameObject btnObj = new GameObject("Button_HUD_Pause", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Outline), typeof(Button));
-        btnObj.transform.SetParent(canvas.transform, false);
+        btnObj.transform.SetParent(safeParent != null ? safeParent : canvas.transform, false);
 
         RectTransform rect = btnObj.GetComponent<RectTransform>();
         rect.anchorMin = new Vector2(1f, 1f);

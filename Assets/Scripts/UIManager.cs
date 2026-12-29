@@ -59,7 +59,7 @@ public class UIManager : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape) && !isGameEnded)
+        if (PlatformInput.IsDesktop && PlatformInput.WasEscapePressedThisFrame() && !isGameEnded)
         {
             if (isPaused)
                 ResumeGame();

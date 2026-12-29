@@ -63,7 +63,7 @@ public class MainMenuController : MonoBehaviour
     private void Update()
     {
         // Chỉ cho phép bấm Esc quay lại Main Menu trên PC (tắt Esc trên Mobile)
-        if (PlatformInput.IsDesktop && levelSelectorPanel != null && levelSelectorPanel.activeSelf && Input.GetKeyDown(KeyCode.Escape))
+        if (PlatformInput.IsDesktop && levelSelectorPanel != null && levelSelectorPanel.activeSelf && PlatformInput.WasEscapePressedThisFrame())
         {
             ShowMainMenu();
         }

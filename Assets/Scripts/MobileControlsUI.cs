@@ -189,8 +189,9 @@ public class MobileControlsUI : MonoBehaviour
         TMP_FontAsset font = canvas.GetComponentInChildren<TMP_Text>(true)?.font;
         CreateProceduralSprites();
 
+        Transform safeParent = SafeAreaFitter.GetOrCreateSafeAreaRoot(canvas);
         controlsRoot = new GameObject("MobileControlsRoot", typeof(RectTransform));
-        controlsRoot.transform.SetParent(canvas.transform, false);
+        controlsRoot.transform.SetParent(safeParent != null ? safeParent : canvas.transform, false);
 
         RectTransform rootRect = controlsRoot.GetComponent<RectTransform>();
         rootRect.anchorMin = Vector2.zero;
@@ -198,7 +199,6 @@ public class MobileControlsUI : MonoBehaviour
         rootRect.offsetMin = Vector2.zero;
         rootRect.offsetMax = Vector2.zero;
 
-        // Đặt phía dưới Victory/GameOver/Terminal/Pause panel trong thứ tự vẽ (nhưng vẫn trên nền HUD)
         controlsRoot.transform.SetAsFirstSibling();
 
         BuildLeftJoystick(controlsRoot.transform);

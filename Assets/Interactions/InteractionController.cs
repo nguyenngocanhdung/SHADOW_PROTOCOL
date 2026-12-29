@@ -81,7 +81,7 @@ public class InteractionController : MonoBehaviour
                 interactionPrompt.SetActive(false);
             }
 
-            if (PlatformInput.IsDesktop && Input.GetKeyDown(extractDataKey))
+            if (PlatformInput.IsDesktop && PlatformInput.WasKeyPressedThisFrame(extractDataKey))
             {
                 if (!terminalUI.IsExtracting || terminalUI.IsShowingConfirmation)
                 {
@@ -98,12 +98,12 @@ public class InteractionController : MonoBehaviour
         // Trên Mobile chỉ dùng 3 nút cảm ứng Panda Paw, tắt phím bàn phím E/Q
         if (PlatformInput.IsDesktop)
         {
-            if (currentDataTarget != null && Input.GetKeyDown(extractDataKey))
+            if (currentDataTarget != null && PlatformInput.WasKeyPressedThisFrame(extractDataKey))
             {
                 currentDataTarget.Interact();
             }
 
-            if (currentGateButton != null && !currentGateButton.IsActivated && Input.GetKeyDown(openGateKey))
+            if (currentGateButton != null && !currentGateButton.IsActivated && PlatformInput.WasKeyPressedThisFrame(openGateKey))
             {
                 currentGateButton.Interact();
             }

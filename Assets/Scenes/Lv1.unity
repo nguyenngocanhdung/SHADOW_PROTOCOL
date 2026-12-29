@@ -444,7 +444,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1874496362000000001, guid: a1b2c3d4e5f64789a0b1c2d3e4f50002, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.5
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 1874496362000000001, guid: a1b2c3d4e5f64789a0b1c2d3e4f50002, type: 3}
       propertyPath: m_LocalPosition.z
@@ -487,12 +487,16 @@ PrefabInstance:
       value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 1874496366000000001, guid: a1b2c3d4e5f64789a0b1c2d3e4f50002, type: 3}
+      propertyPath: viewAngle
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 1874496366000000001, guid: a1b2c3d4e5f64789a0b1c2d3e4f50002, type: 3}
       propertyPath: viewRadius
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 1874496366000000001, guid: a1b2c3d4e5f64789a0b1c2d3e4f50002, type: 3}
       propertyPath: closeDetectionRadius
-      value: 3
+      value: 0.25
       objectReference: {fileID: 0}
     - target: {fileID: 1874496369000000001, guid: a1b2c3d4e5f64789a0b1c2d3e4f50002, type: 3}
       propertyPath: bulletDamage
@@ -508,7 +512,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1874496370000000001, guid: a1b2c3d4e5f64789a0b1c2d3e4f50002, type: 3}
       propertyPath: patrolAreaSize.y
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1874496370000000001, guid: a1b2c3d4e5f64789a0b1c2d3e4f50002, type: 3}
       propertyPath: patrolAreaCenter.x
@@ -1232,6 +1236,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: dd1893b5ff8e94144ad11c2b24f978f3, type: 3}
+--- !u!114 &1082416188 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3091656987889665599, guid: dd1893b5ff8e94144ad11c2b24f978f3, type: 3}
+  m_PrefabInstance: {fileID: 1082416187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1a2b3c4d5e64789b0c1d2e3f4a50002, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LaserGate
 --- !u!1001 &1100224900
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1340,6 +1355,18 @@ PrefabInstance:
     - target: {fileID: 1931170793268547390, guid: c919f218976c1364f9d8299fa8d4d97f, type: 3}
       propertyPath: m_Name
       value: Button_Small (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1931170793268547399, guid: c919f218976c1364f9d8299fa8d4d97f, type: 3}
+      propertyPath: gatesToOpen.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1931170793268547399, guid: c919f218976c1364f9d8299fa8d4d97f, type: 3}
+      propertyPath: 'gatesToOpen.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1082416188}
+    - target: {fileID: 1931170793268547399, guid: c919f218976c1364f9d8299fa8d4d97f, type: 3}
+      propertyPath: openNearestGateIfUnassigned
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6308,6 +6335,8 @@ MonoBehaviour:
   victoryPanel: {fileID: 1197827490}
   levelSelectorSceneName: MainMenu
   nextSceneName: Lv2
+  enablePauseMenu: 1
+  pausePanel: {fileID: 0}
 --- !u!4 &7100000034
 Transform:
   m_ObjectHideFlags: 0
@@ -7017,6 +7046,7 @@ MonoBehaviour:
   terminalPanel: {fileID: 7100000056}
   playerMovement: {fileID: 7100000103}
   closeOnExtract: 1
+  pauseGameWhileOpen: 1
   missionManager: {fileID: 7100000033}
 --- !u!1 &7100000063
 GameObject:

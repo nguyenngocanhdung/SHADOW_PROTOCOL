@@ -46,6 +46,11 @@ public class GuardMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
         detection = GetComponent<GuardDetection>();
+
+        if (rb != null)
+        {
+            rb.interpolation = RigidbodyInterpolation2D.Interpolate;
+        }
     }
 
     /// <summary>

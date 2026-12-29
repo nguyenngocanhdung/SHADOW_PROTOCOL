@@ -79,7 +79,7 @@ public class GuardAI : MonoBehaviour
         patrol.HandleObstacleHit();
     }
 
-    private void Update()
+    private void FixedUpdate()
     {
         if (Time.timeScale == 0f) return;
 

@@ -148,13 +148,29 @@ public class GuardLaser : MonoBehaviour
             yield return null;
         }
 
-        // 2. Giai đoạn bắn tia laze thật
+        // 2. Giai đoạn bắn tia laze thật (kiểm tra trúng xuyên suốt beamDuration, mỗi tia chỉ gây sát thương 1 lần)
         SetLineVisual(beamWidth, beamColor);
-        UpdateBeamEndpoints(lockedDirection, out Vector2 origin, out float beamLength);
         PlayLaserSound();
-        CheckPlayerHit(origin, lockedDirection, beamLength);
 
-        yield return new WaitForSeconds(beamDuration);
+        bool hasDamagedPlayer = false;
+        float beamElapsed = 0f;
+        do
+        {
+            if (Time.timeScale > 0f)
+            {
+                UpdateBeamEndpoints(lockedDirection, out Vector2 origin, out float beamLength);
+
+                if (!hasDamagedPlayer && CheckPlayerHit(origin, lockedDirection, beamLength))
+                {
+                    hasDamagedPlayer = true;
+                }
+
+                beamElapsed += Time.deltaTime;
+            }
+
+            yield return null;
+        }
+        while (beamElapsed < beamDuration);
 
         lineRenderer.enabled = false;
         laserCoroutine = null;
@@ -190,13 +206,16 @@ public class GuardLaser : MonoBehaviour
         lineRenderer.SetPosition(1, endPoint);
     }
 
-    private void CheckPlayerHit(Vector2 origin, Vector2 direction, float beamLength)
+    private bool CheckPlayerHit(Vector2 origin, Vector2 direction, float beamLength)
     {
         float castRadius = Mathf.Max(0.05f, beamWidth * 0.45f);
         RaycastHit2D playerHit = Physics2D.CircleCast(origin, castRadius, direction, beamLength, playerMask);
-        if (playerHit.collider == null) return;
+        if (playerHit.collider == null) return false;
 
         IDamageable damageable = playerHit.collider.GetComponent<IDamageable>();
-        damageable?.TakeDamage(laserDamage);
+        if (damageable == null) return false;
+
+        damageable.TakeDamage(laserDamage);
+        return true;
     }
 }

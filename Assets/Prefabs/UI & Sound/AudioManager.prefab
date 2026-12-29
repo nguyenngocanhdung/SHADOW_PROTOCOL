@@ -51,7 +51,7 @@ MonoBehaviour:
   footstepClip: {fileID: 0}
   interactClip: {fileID: 8300000, guid: 78ab925bf4d765a429ce789657a4e3e4, type: 3}
   alarmClip: {fileID: 0}
-  victoryClip: {fileID: 0}
+  victoryClip: {fileID: 8300000, guid: 29da798acb5bca24b9af2e7f402c664c, type: 3}
   gameOverClip: {fileID: 8300000, guid: c28bbec92e5f0de448e448cd155ca954, type: 3}
   guardShootClip: {fileID: 8300000, guid: 9d0eb2b3341725441b17d405c7352716, type: 3}
   guardLaserClip: {fileID: 8300000, guid: 3e8848d739587d945be9a68a1301c131, type: 3}
